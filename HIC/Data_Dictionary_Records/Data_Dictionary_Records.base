@@ -1,0 +1,8 @@
+filters:
+  and:
+    - '!file.name.contains(".base")'
+    - '!file.name.contains("template-")'
+    - file.tags.contains("data_dictionary_record")
+views:
+  - type: table
+    name: View

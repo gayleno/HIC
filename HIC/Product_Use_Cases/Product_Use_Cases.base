@@ -1,0 +1,8 @@
+filters:
+  and:
+    - '!file.name.contains(".base")'
+    - '!file.name.contains("template-")'
+    - file.tags.contains("product_use_case")
+views:
+  - type: table
+    name: View

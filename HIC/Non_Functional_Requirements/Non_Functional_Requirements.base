@@ -1,0 +1,8 @@
+filters:
+  and:
+    - '!file.name.contains(".base")'
+    - '!file.name.contains("template-")'
+    - file.tags.contains("non_functional_requirement")
+views:
+  - type: table
+    name: View
