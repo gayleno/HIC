@@ -10,22 +10,42 @@ tags:
 
 # Quick Set Up Guide
 > [!important] 
-> 1. Download the HIC folder from [Github](https://github.com/gayleno/HIC-template/tree/main/HIC)
-> 2. Place the HIC folder in a cloud drive, to ensure contents are backed up as added.
-> 3. Open Obsidian > select "Open Folder as Vault" > select HIC folder.
-> 4. Open Obsidian Settings > Community Plugins > Exit Restricted Mode
-> 5. Click on "Browse"
-> 6. Select "Templater" > Install > Enable
-> 7. Select "Git" > Install > Enable
-> 8. Select "QuickAdd" > Install > Enable
-> 9. Select "Folder Notes" > Install > Enable
-> 10. Select "K-Plex" > Install > Enable
-> 11. Select "Excalidraw" > Install > Enable
-> 12. Place cursor into README file to set active window
-> 13. Press "Ctrl" + "P" to open Command Palette > Toggle between Excalidraw and Markdown
-> 14. Reopen Obsidian Settings if window was closed
-> 15. Modify Templater settings according to screenshots in README Excalidraw
-> 16. Modify Excalidraw settings according to screenshots in README Excalidraw
+> 1. Download and install [Github Desktop](https://github.com/apps/desktop).
+> 2. Navigate to [HIC template repository](https://github.com/gayleno/HIC).
+> 3. Click on "Use this template" > Create a new repository.
+> ![[screenshot-Github-Use_this_Template.png]]
+> 	1. Start with a template: gayleno/HIC
+> 	2. Include all branches: On
+> 	3. Owner: yourself
+> 	4. Repository name: HIC
+> 	5. Choose visibility: Private
+> 	6. Choose hash algorithm: SHA-256
+> 	7. Create repository
+> ![[screenshot-Github_Use_this_Template-Create_a_new_repository.png]]
+> 4. Navigate to your newly created HIC repository, on your Github profile.
+> 5. Click on "Code" > Open with GitHub Desktop.
+> ![[screenshot-Github_Code-Open_with_Github_desktop.png]]
+> 6. GitHub Desktop opens automatically with "Clone a repository" prompt
+> ![[screenshot-Github_Desktop-clone_a_repository.png]]
+> 	1. Repository URL is the URL of your HIC repository.
+> 	2. Local path should point to a folder called HIC in a cloud drive, so contents are backed up automatically.
+>>[!caution] This creates a Git repository on your computer named HIC, containing .git files, a LICENSE file, a README file, and another folder named HIC. The internal HIC folder will become the vault - not the top level Git repository folder.
+>>![[screenshot-File_Explorer-HIC_file_Structure.png]]
+> 7. Open Obsidian > select "Open Folder as Vault" > select internal HIC folder from within Git Repository HIC folder.
+> ![[screenshot-Obsidian_Vault_Manager-Open_folder_as_vault.png]]
+> 8. Open Obsidian Settings > Community Plugins > Exit Restricted Mode
+> 9. Click on "Browse"
+> 10. Select "Templater" > Install > Enable
+> 11. Select "Git" > Install > Enable
+> 12. Select "QuickAdd" > Install > Enable
+> 13. Select "Folder Notes" > Install > Enable
+> 14. Select "K-Plex" > Install > Enable
+> 15. Select "Excalidraw" > Install > Enable
+> 16. Place cursor into README file to set active window
+> 17. Press "Ctrl" + "P" to open Command Palette > Toggle between Excalidraw and Markdown
+> 18. Reopen Obsidian Settings if window was closed
+> 19. Modify Templater settings according to screenshots in README Excalidraw
+> 20. Modify Excalidraw settings according to screenshots in README Excalidraw
 
 # Excalidraw Data
 
@@ -63,6 +83,20 @@ d32fbb42278409ad6662a04077d066d8cd2a600a: [[screenshot-Excalidraw_Settings_Basic
 165f0636d0a1e2f32d3725ec80dc31895ead08fd: [[screenshot-Excalidraw_Settings_Stencils.png]]
 
 4b156d1748abef824c7cc4a3050f7c4bbbb1e628: [[screenshot-Excalidraw_Settings_Stencil_Library.png]]
+
+490b568c38d9dba34c76348eae145bf9580cf849: [[screenshot-Github_Desktop-clone_a_repository.png]]
+
+d2079b307d919bb122183916fcacdcc63aba3713: [[screenshot-File_Explorer-HIC_file_Structure.png]]
+
+3e0ad24ba8b15ba604a0f0a3eb5f6568685aecb6: [[screenshot-Obsidian_Vault_Manager-Open_folder_as_vault.png]]
+
+d4ee176aaa12b25026ed480ccacdded2d703be05: [[screenshot-Obsidian_Vault_Manager-Vault_path.png]]
+
+9f8367f49b3297ceab48be79e6aa6f034db148a2: [[screenshot-Github_Use_this_Template-Create_a_new_repository.png]]
+
+686e5e65b13e25240b5674dc0f54c6b4880f3b2b: [[screenshot-Github-Use_this_Template.png]]
+
+8f38fe5c616518ee0227d1fa4fbd65661bb9c2bf: [[screenshot-Github_Code-Open_with_Github_desktop.png]]
 
 %%
 ## Drawing
@@ -117,20 +151,38 @@ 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
 
-1ErKwmqYYcObEhhKd7gTOb/42U+YqwZCg8it2VQFgEhHeX816nx7vGKbgjEqFzSWFWJB8h8htJexKIGx1dextB9BiA0QkohBzAYQ3ZUBag4BUAaHgPskHQHRmQlXNa/HXLVG5qg7ZyQjSnn7kdM3bmBBpmPbZnO83Wm0R0tJ9AGxJw3a0B/lIB/2qg307RaOG6zGm6oW0QWROPcQEtu2yR1dJwR34RrB6BQhlW711LG7iB+OoAR2kqmQ+5SAjIds
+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
 
-WOICcpR7fLjEEsUQClmcOOuPlO4TSAClpPZPJDuATkttxCjOmA1PbL5KDOnpsgvUIV6xCBNAlRUk70jzYxdILaPx1c2BskxOFYwgcp7ASAnAmx2wvRESkLh9pQUKqCniCZNAIAQ6A3Kh1coA0pex0i2Bw6o30BMhY2Jx3PjSIAUVlwSVcd2UdhoccUyUs6GLoE78f46p7gAtM73n6UMVkg2MOVs14EdgOVBZVHsdEJ2UJKJh4EBZgF10IWYze2W6
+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
 
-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
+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
 
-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
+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
 
-R+u7fpIMEASJlrYxCAhB9Bi/F/h/Mhp+4QIUGQrBNB2QSaQjOAKTdLB/D/K+Dv++B77/l/MhtIh7JcFnO+oBu/TfCWiCr/LvhXzaSJx+kOYDvkv2AGZA2kMcMOJAIf4yRpk9EUZLQiAG/8V+DIKiEPzYAUBFoFtSgugO769gyQlEHAXgLGYBhyB+/H/t3zIHQgvYO1Fxp4hoFQCMBMAjGB/yVDLI3ooRDkG0BVhHB8MuYWYEN1mDYoj6vA6EByBC
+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
 
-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
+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
 
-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
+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
 
-D6Dq5sg+UV3s0n9QfgGOoyJgNkEtwYAregIjPvWHVwkA4AbAX0DBChFwAPwsIqmKcLhKYAKR4IrMO4MqB8QogvoYvr6DgCaQmwZgcUQcmL7MBJAuA+oIqLtD9xwAKFAdsECY5B9ooQAA
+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
+
+Md/e0UIAA===
 ```
 %%
