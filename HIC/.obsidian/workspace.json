@@ -1,0 +1,241 @@
+{
+  "main": {
+    "id": "7857bfb312197c91",
+    "type": "split",
+    "children": [
+      {
+        "id": "c3da2920bac7c8f9",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "f62527dd3800a932",
+            "type": "leaf",
+            "state": {
+              "type": "excalidraw",
+              "state": {
+                "file": "00-sys_tools/templates/template-Diagram_Context.md"
+              },
+              "icon": "excalidraw-icon",
+              "title": "template-Diagram_Context"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "36f62ec6f10349d3",
+    "type": "split",
+    "children": [
+      {
+        "id": "5bc9e9e34ab14eda",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "b7edd335a3505ba7",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "3763c1057900dad6",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "e5669f6535a6fab6",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "3cf82de09913f051",
+    "type": "split",
+    "children": [
+      {
+        "id": "262715b67cd59e21",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "88931bb3d3c936e0",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "README.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks"
+            }
+          },
+          {
+            "id": "b9b9be2b395c2308",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "README.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links"
+            }
+          },
+          {
+            "id": "4fa257185f3a50b6",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "0e8e037414b62c6d",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "c997b4334d18584f",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "README.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": true,
+      "templates:Insert template": true,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": true,
+      "templater-obsidian:Templater": false,
+      "obsidian-excalidraw-plugin:New drawing": false,
+      "k-plex:Open K-Plex canvas": false,
+      "obsidian-git:Open Git source control": false
+    }
+  },
+  "active": "f62527dd3800a932",
+  "lastOpenFiles": [
+    "00-sys_tools/templates/template-Diagram_Use_Case.md",
+    "00-sys_tools/libraries/local-library.excalidrawlib",
+    "README.md",
+    "Objectives/OBJ1-Check_success.md",
+    "Business_Use_Cases/BUC1-Purchase_Sell.md",
+    "Objectives/Untitled",
+    "00-sys_tools/templates/template-Assignment.md",
+    "00-sys_tools/external",
+    "00-sys_tools/archive",
+    "Risks/RSK1-Minors_purchase.md",
+    "Stakeholders/STK1-Gaylen_Sturko.md",
+    "00-sys_tools/templates/template-Business_Event.md",
+    "00-sys_tools/templates/template-Business_Rule.md",
+    "00-sys_tools/templates/template-Business_Use_Case.md",
+    "00-sys_tools/templates/template-Constraint.md",
+    "00-sys_tools/templates/template-Data_Dictionary_Record.md",
+    "00-sys_tools/templates/template-Excalidraw.md",
+    "00-sys_tools/templates/template-Functional_Requirement.md",
+    "00-sys_tools/templates/template-Glossary_Record.md",
+    "00-sys_tools/templates/template-Meeting.md",
+    "00-sys_tools/templates/template-Non_Functional_Requirement.md",
+    "00-sys_tools/templates/template-Objective.md",
+    "00-sys_tools/templates/template-Product_Use_Case.md",
+    "00-sys_tools/templates/template-Risk.md",
+    "00-sys_tools/templates/template-Stakeholder.md",
+    "Assignments/Assignments.base",
+    "Data_Dictionary_Records/DAT1-Orders.md",
+    "Glossary_Records/GLS1-Validate.md",
+    "Meetings/MTG1-2026_12_05.md",
+    "Risks/RSK1-Risk_.md",
+    "00-sys_tools/scripts/excalidraw/Downloaded/Box Selected Elements.svg",
+    "00-sys_tools/scripts/excalidraw/Downloaded/Convert selected text elements to sticky notes.svg",
+    "00-sys_tools/scripts/excalidraw/Downloaded",
+    "Stakeholders/Stakeholders.base",
+    "Risks/Risks.base",
+    "Product_Use_Cases/Product_Use_Cases.base",
+    "Objectives/Objectives.base",
+    "00-sys_tools/attachments/screenshot-Excalidraw_Settings_Basic.png",
+    "00-sys_tools/attachments/screenshot-Templater_Settings_File_Creation.png",
+    "00-sys_tools/attachments/screenshot-Templater_Settings_Startup_User.png",
+    "00-sys_tools/attachments/screenshot-Templater_Settings_Excluded_Folders.png",
+    "00-sys_tools/attachments/screenshot-Excalidraw_Settings_Files_and_Folders_Menu.png",
+    "00-sys_tools/attachments/screenshot-Excalidraw_Settings_Basic_Menu.png",
+    "00-sys_tools/attachments/screenshot-Excalidraw_Settings_Files_and_Folders.png",
+    "00-sys_tools/attachments/screenshot-Excalidraw_Settings_Stencil_Library.png"
+  ]
+}

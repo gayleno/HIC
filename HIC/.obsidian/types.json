@@ -1,0 +1,15 @@
+{
+  "types": {
+    "aliases": "aliases",
+    "cssclasses": "multitext",
+    "tags": "tags",
+    "start-date": "datetime",
+    "submission-deadline": "datetime",
+    "date-start": "datetime",
+    "date-deadline": "datetime",
+    "date": "datetime",
+    "identifier_number": "number",
+    "identifier-number": "number",
+    "count": "number"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "alwaysUpdateLinks": true,
+  "promptDelete": false,
+  "attachmentFolderPath": "00-sys_tools/attachments",
+  "userIgnoreFilters": [
+    "00-sys_tools/"
+  ]
+}

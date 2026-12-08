@@ -9,20 +9,23 @@ tags:
 > 2. Start fresh > set up a new vault > in small batches, import the files you captured from the broken vault > test to make sure everything continues to work. 
 
 # Quick Set Up Guide
-> [!important] Open Obsidian Settings > Community Plugins > Exit Restricted Mode
-> In the Community Plugins settings page:
-> 1. Click on "Browse"
-> 2. Select "Templater" > Install > Enable
-> 3. Select "Git" > Install > Enable
-> 4. Select "QuickAdd" > Install > Enable
-> 5. Select "Folder Notes" > Install > Enable
-> 6. Select "K-Plex" > Install > Enable
-> 7. Select "Excalidraw" > Install > Enable
-> 8. Place cursor into README file to set active window
-> 9. Press "Ctrl" + "P" to open Command Palette > Toggle between Excalidraw and Markdown
-> 10. Reopen Obsidian Settings if window was closed
-> 11. Modify Templater settings according to screenshots in README Excalidraw
-> 12. Modify Excalidraw settings according to screenshots in README Excalidraw
+> [!important] 
+> 1. Download the HIC folder from [Github](https://github.com/gayleno/HIC-template/tree/main/HIC)
+> 2. Place the HIC folder in a cloud drive, to ensure contents are backed up as added.
+> 3. Open Obsidian > select "Open Folder as Vault" > select HIC folder.
+> 4. Open Obsidian Settings > Community Plugins > Exit Restricted Mode
+> 5. Click on "Browse"
+> 6. Select "Templater" > Install > Enable
+> 7. Select "Git" > Install > Enable
+> 8. Select "QuickAdd" > Install > Enable
+> 9. Select "Folder Notes" > Install > Enable
+> 10. Select "K-Plex" > Install > Enable
+> 11. Select "Excalidraw" > Install > Enable
+> 12. Place cursor into README file to set active window
+> 13. Press "Ctrl" + "P" to open Command Palette > Toggle between Excalidraw and Markdown
+> 14. Reopen Obsidian Settings if window was closed
+> 15. Modify Templater settings according to screenshots in README Excalidraw
+> 16. Modify Excalidraw settings according to screenshots in README Excalidraw
 
 # Excalidraw Data
 
@@ -112,22 +115,22 @@ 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
 
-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
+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
 
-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
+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
 
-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
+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
 
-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
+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
 
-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
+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
 
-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
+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
 
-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
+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
 
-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
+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
 
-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
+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
 ```
 %%

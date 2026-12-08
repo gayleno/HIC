@@ -1,0 +1,81 @@
+{
+  "data_version": 2,
+  "command_timeout": 5,
+  "templates_folder": "00-sys_tools/templates",
+  "templates_pairs": [],
+  "trigger_on_file_creation_mode": "folder",
+  "only_trigger_for_matching_files": false,
+  "auto_jump_to_cursor": false,
+  "jump_to_cursor_after_file_name": true,
+  "shell_path": "",
+  "user_scripts_folder": "00-sys_tools/scripts",
+  "folder_templates": [
+    {
+      "folder": "Assignments",
+      "template": "00-sys_tools/templates/template-Assignment.md"
+    },
+    {
+      "folder": "Business_Events",
+      "template": "00-sys_tools/templates/template-Business_Event.md"
+    },
+    {
+      "folder": "Business_Rules",
+      "template": "00-sys_tools/templates/template-Business_Rule.md"
+    },
+    {
+      "folder": "Business_Use_Cases",
+      "template": "00-sys_tools/templates/template-Business_Use_Case.md"
+    },
+    {
+      "folder": "Constraints",
+      "template": "00-sys_tools/templates/template-Constraint.md"
+    },
+    {
+      "folder": "Data_Dictionary_Records",
+      "template": "00-sys_tools/templates/template-Data_Dictionary_Record.md"
+    },
+    {
+      "folder": "Functional_Requirements",
+      "template": "00-sys_tools/templates/template-Functional_Requirement.md"
+    },
+    {
+      "folder": "Glossary_Records",
+      "template": "00-sys_tools/templates/template-Glossary_Record.md"
+    },
+    {
+      "folder": "Meetings",
+      "template": "00-sys_tools/templates/template-Meeting.md"
+    },
+    {
+      "folder": "Non_Functional_Requirements",
+      "template": "00-sys_tools/templates/template-Non_Functional_Requirement.md"
+    },
+    {
+      "folder": "Objectives",
+      "template": "00-sys_tools/templates/template-Objective.md"
+    },
+    {
+      "folder": "Product_Use_Cases",
+      "template": "00-sys_tools/templates/template-Product_Use_Case.md"
+    },
+    {
+      "folder": "Risks",
+      "template": "00-sys_tools/templates/template-Risk.md"
+    },
+    {
+      "folder": "Stakeholders",
+      "template": "00-sys_tools/templates/template-Stakeholder.md"
+    }
+  ],
+  "file_templates": [],
+  "syntax_highlighting": true,
+  "syntax_highlighting_mobile": false,
+  "enabled_templates_hotkeys": [],
+  "startup_templates": [],
+  "intellisense_render": "1",
+  "ignore_folders_on_creation": [
+    {
+      "folder": "00-sys_tools"
+    }
+  ]
+}
