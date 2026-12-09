@@ -35,6 +35,14 @@
       "template": "00-sys_tools/templates/template-Data_Dictionary_Record.md"
     },
     {
+      "folder": "Diagrams/Context",
+      "template": "00-sys_tools/templates/template-Diagram_Context.md"
+    },
+    {
+      "folder": "Diagrams/Use_Case",
+      "template": "00-sys_tools/templates/template-Diagram_Use_Case.md"
+    },
+    {
       "folder": "Functional_Requirements",
       "template": "00-sys_tools/templates/template-Functional_Requirement.md"
     },

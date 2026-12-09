@@ -11,25 +11,6 @@
             "id": "f62527dd3800a932",
             "type": "leaf",
             "state": {
-              "type": "bases",
-              "state": {
-                "file": "Diagrams/Diagrams.base",
-                "viewName": "View"
-              },
-              "icon": "lucide-table",
-              "title": "Diagrams"
-            }
-          }
-        ]
-      },
-      {
-        "id": "f42d17520d3a566e",
-        "type": "tabs",
-        "children": [
-          {
-            "id": "45b2a52b84224a55",
-            "type": "leaf",
-            "state": {
               "type": "markdown",
               "state": {
                 "file": "screenshot-set_up.md",
@@ -39,23 +20,8 @@
               "icon": "lucide-file",
               "title": "screenshot-set_up"
             }
-          },
-          {
-            "id": "b6a546e8959991e2",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "README.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "README"
-            }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -226,10 +192,20 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "b6a546e8959991e2",
+  "active": "f62527dd3800a932",
   "lastOpenFiles": [
-    "screenshot-set_up.md",
     "README.md",
+    "00-sys_tools/templates/template-Diagram_Context.md",
+    "screenshot-set_up.md",
+    "00-sys_tools/attachments/Pasted image 20261208172230.png",
+    "Diagrams/Use_Case/Use_Case.base",
+    "00-sys_tools/templates/template-Diagram_Use_Case.md",
+    "Diagrams/Use_Case",
+    "Diagrams/Context/Context.base",
+    "00-sys_tools/attachments/screenshot-Templater_Settings-Folder_templates.png",
+    "Diagrams/Context",
+    "00-sys_tools/attachments/screenshot-Templater_Settings-Folder_Templates.png",
+    "00-sys_tools/attachments/screenshot-Templater_Settings.png",
     "Diagrams/Diagrams.base",
     "00-sys_tools/attachments/screenshot-Github_Use_this_Template-Create_a_new_repository.png",
     "00-sys_tools/attachments/screenshot-Obsidian_Vault_Manager-Open_folder_as_vault.png",
@@ -237,15 +213,12 @@
     "00-sys_tools/attachments/screenshot-Github_Code-Open_with_Github_desktop.png",
     "00-sys_tools/attachments/screenshot-Github-Use_this_Template.png",
     "00-sys_tools/attachments/screenshot-Obsidian_Vault_Manager-Vault_path.png",
-    "00-sys_tools/attachments/screenshot-File_Explorer-HIC_file_Structure.png",
     "00-sys_tools/templates/template-Assignment.md",
     "Stakeholders/Untitled.md",
     "Business_Rules/Untitled.md",
     "Assignments/Untitled.md",
     "Business_Events/Untitled.md",
     "Diagrams/Untitled.md",
-    "00-sys_tools/templates/template-Diagram_Context.md",
-    "00-sys_tools/templates/template-Diagram_Use_Case.md",
     "00-sys_tools/libraries/local-library.excalidrawlib",
     "Objectives/OBJ1-Check_success.md",
     "Business_Use_Cases/BUC1-Purchase_Sell.md",
@@ -265,13 +238,6 @@
     "00-sys_tools/templates/template-Meeting.md",
     "00-sys_tools/templates/template-Non_Functional_Requirement.md",
     "00-sys_tools/templates/template-Objective.md",
-    "Assignments/Assignments.base",
-    "00-sys_tools/scripts/excalidraw/Downloaded/Box Selected Elements.svg",
-    "00-sys_tools/scripts/excalidraw/Downloaded/Convert selected text elements to sticky notes.svg",
-    "00-sys_tools/scripts/excalidraw/Downloaded",
-    "Stakeholders/Stakeholders.base",
-    "Risks/Risks.base",
-    "Product_Use_Cases/Product_Use_Cases.base",
-    "00-sys_tools/attachments/screenshot-Excalidraw_Settings_Basic.png"
+    "Assignments/Assignments.base"
   ]
 }

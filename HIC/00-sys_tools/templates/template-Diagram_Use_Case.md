@@ -1,6 +1,7 @@
 ---
 excalidraw-plugin: parsed
 tags:
+  - use-case-diagram
 ---
 
 # Excalidraw Data
