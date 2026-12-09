@@ -32,6 +32,20 @@
             "state": {
               "type": "markdown",
               "state": {
+                "file": "screenshot-set_up.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "screenshot-set_up"
+            }
+          },
+          {
+            "id": "b6a546e8959991e2",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
                 "file": "README.md",
                 "mode": "source",
                 "source": false
@@ -40,7 +54,8 @@
               "title": "README"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -211,11 +226,12 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "45b2a52b84224a55",
+  "active": "b6a546e8959991e2",
   "lastOpenFiles": [
+    "screenshot-set_up.md",
+    "README.md",
     "Diagrams/Diagrams.base",
     "00-sys_tools/attachments/screenshot-Github_Use_this_Template-Create_a_new_repository.png",
-    "README.md",
     "00-sys_tools/attachments/screenshot-Obsidian_Vault_Manager-Open_folder_as_vault.png",
     "00-sys_tools/attachments/screenshot-Github_Desktop-clone_a_repository.png",
     "00-sys_tools/attachments/screenshot-Github_Code-Open_with_Github_desktop.png",
@@ -228,7 +244,6 @@
     "Assignments/Untitled.md",
     "Business_Events/Untitled.md",
     "Diagrams/Untitled.md",
-    "Untitled.md",
     "00-sys_tools/templates/template-Diagram_Context.md",
     "00-sys_tools/templates/template-Diagram_Use_Case.md",
     "00-sys_tools/libraries/local-library.excalidrawlib",
@@ -257,7 +272,6 @@
     "Stakeholders/Stakeholders.base",
     "Risks/Risks.base",
     "Product_Use_Cases/Product_Use_Cases.base",
-    "Objectives/Objectives.base",
     "00-sys_tools/attachments/screenshot-Excalidraw_Settings_Basic.png"
   ]
 }
