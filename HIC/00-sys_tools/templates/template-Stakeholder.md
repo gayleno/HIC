@@ -11,7 +11,7 @@ console.log("Stakeholder basenames", stakeholderBaseNames)
 let stakeholderNames = [];
 stakeholderBaseNames.forEach((file) => {stakeholderNames.push(file.replace(/[S][T][K]\d*[-]/, ""))});
 let names = [];
-stakeholderNames.forEach((file) => {names.push(file.replace("_", " "))});
+stakeholderNames.forEach((file) => { if (file != "Untitled") {names.push(file.replace("_", " "))}});
 console.log(stakeholderNames);
 <!-- get path of intended folder for storing note -->
 

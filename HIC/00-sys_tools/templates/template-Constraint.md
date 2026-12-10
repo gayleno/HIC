@@ -23,7 +23,7 @@ let filenames = [];
 basenames.forEach((file) => {filenames.push(file.replace(/[A-Z][A-Z][A-Z]\d*[-]/, ""))});
 console.log(`${fileType} filenames:`, filenames);
 let names = [];
-filenames.forEach((file) => {names.push(file.replace("_", " "))});
+filenames.forEach((file) => { if (file != "Untitled") {names.push(file.replace("_", " "))}});
 console.log(`${fileType} names:`, names)
 <!-- get path of intended folder for storing note -->
 
@@ -66,8 +66,8 @@ const inputs = await quickAddApi.requestInputs([
 	{id:`description`, label:`Description`, type:"textarea", placeholder:`Describe the ${fileTypeWords} specifically, but concisely.` },
 	{id:`type`, label:`Constraint type`, type:"suggester", options: constraintTypes},
 	{id:`originator`, label:`Originator`, type:"suggester", options: stakeholderBasenames, allowCustomInput: false},
-	{id:`related_buc`, label:`Related Business Use Case`, type:"suggester", options: bucBasenames, allowCustomInput: false},
-	{id:`related_puc`, label:`Related Product Use Case`, type:"suggester", options: pucBasenames, allowCustomInput: false}
+	{id:`related_buc`, label:`Related Business Use Case`, type:"suggester", options: bucBasenames, suggesterConfig: {allowCustomInput: false, multiSelect: true, returnArray: true}},
+	{id:`related_puc`, label:`Related Product Use Case`, type:"suggester", options: pucBasenames, suggesterConfig: {allowCustomInput: false, multiSelect: true, returnArray: true}}
 ],{
 title: `Capture ${fileTypeWords}`,
 description: `Enter details, then view the file in the ${fileTypePluralWords} folder.`

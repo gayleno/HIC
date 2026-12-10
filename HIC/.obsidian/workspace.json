@@ -4,21 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "c3da2920bac7c8f9",
+        "id": "8dfee729226d1103",
         "type": "tabs",
         "children": [
           {
-            "id": "f62527dd3800a932",
+            "id": "7a6edfc24b4db62d",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "screenshot-set_up.md",
+                "file": "00-sys_tools/templates/template-Stakeholder.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "screenshot-set_up"
+              "title": "template-Stakeholder"
             }
           }
         ]
@@ -83,7 +83,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 252.5
   },
   "right": {
     "id": "3cf82de09913f051",
@@ -192,52 +192,53 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "f62527dd3800a932",
+  "active": "7a6edfc24b4db62d",
   "lastOpenFiles": [
-    "README.md",
+    "Stakeholders/Untitled.md",
+    "00-sys_tools/templates/template-Stakeholder.md",
+    "00-sys_tools/templates/template-Risk.md",
+    "00-sys_tools/templates/template-Product_Use_Case.md",
+    "00-sys_tools/templates/template-Objective.md",
+    "00-sys_tools/templates/template-Non_Functional_Requirement.md",
+    "00-sys_tools/templates/template-Meeting.md",
+    "00-sys_tools/templates/template-Glossary_Record.md",
+    "00-sys_tools/templates/template-Functional_Requirement.md",
+    "00-sys_tools/templates/template-Excalidraw.md",
+    "00-sys_tools/templates/template-Diagram_Use_Case.md",
     "00-sys_tools/templates/template-Diagram_Context.md",
-    "screenshot-set_up.md",
+    "00-sys_tools/templates/template-Constraint.md",
+    "00-sys_tools/templates/template-Assignment.md",
+    "00-sys_tools/templates/template-Business_Event.md",
+    "00-sys_tools/templates/template-Business_Rule.md",
+    "00-sys_tools/templates/template-Business_Use_Case.md",
+    "00-sys_tools/templates/template-Data_Dictionary_Record.md",
+    "Data_Dictionary_Records/Untitled.md",
+    "Data_Dictionary_Records/DAT1-Recrod.md",
+    "Business_Events/EVT1-__.md",
+    "Meetings/MTG1-2026_12_10.md",
+    "Meetings/MTG4-2026_12_10.md",
+    "Meetings/MTG3-2026_12_10.md",
+    "Meetings/MTG2-2026_12_10.md",
+    "Meetings/Untitled 1.md",
+    "Diagrams/Diagrams.base",
     "00-sys_tools/attachments/Pasted image 20261208172230.png",
     "Diagrams/Use_Case/Use_Case.base",
-    "00-sys_tools/templates/template-Diagram_Use_Case.md",
     "Diagrams/Use_Case",
     "Diagrams/Context/Context.base",
     "00-sys_tools/attachments/screenshot-Templater_Settings-Folder_templates.png",
     "Diagrams/Context",
     "00-sys_tools/attachments/screenshot-Templater_Settings-Folder_Templates.png",
     "00-sys_tools/attachments/screenshot-Templater_Settings.png",
-    "Diagrams/Diagrams.base",
     "00-sys_tools/attachments/screenshot-Github_Use_this_Template-Create_a_new_repository.png",
     "00-sys_tools/attachments/screenshot-Obsidian_Vault_Manager-Open_folder_as_vault.png",
     "00-sys_tools/attachments/screenshot-Github_Desktop-clone_a_repository.png",
     "00-sys_tools/attachments/screenshot-Github_Code-Open_with_Github_desktop.png",
     "00-sys_tools/attachments/screenshot-Github-Use_this_Template.png",
     "00-sys_tools/attachments/screenshot-Obsidian_Vault_Manager-Vault_path.png",
-    "00-sys_tools/templates/template-Assignment.md",
-    "Stakeholders/Untitled.md",
-    "Business_Rules/Untitled.md",
-    "Assignments/Untitled.md",
-    "Business_Events/Untitled.md",
-    "Diagrams/Untitled.md",
     "00-sys_tools/libraries/local-library.excalidrawlib",
-    "Objectives/OBJ1-Check_success.md",
-    "Business_Use_Cases/BUC1-Purchase_Sell.md",
     "Objectives/Untitled",
     "00-sys_tools/external",
     "00-sys_tools/archive",
-    "Risks/RSK1-Minors_purchase.md",
-    "Stakeholders/STK1-Gaylen_Sturko.md",
-    "00-sys_tools/templates/template-Business_Event.md",
-    "00-sys_tools/templates/template-Business_Rule.md",
-    "00-sys_tools/templates/template-Business_Use_Case.md",
-    "00-sys_tools/templates/template-Constraint.md",
-    "00-sys_tools/templates/template-Data_Dictionary_Record.md",
-    "00-sys_tools/templates/template-Excalidraw.md",
-    "00-sys_tools/templates/template-Functional_Requirement.md",
-    "00-sys_tools/templates/template-Glossary_Record.md",
-    "00-sys_tools/templates/template-Meeting.md",
-    "00-sys_tools/templates/template-Non_Functional_Requirement.md",
-    "00-sys_tools/templates/template-Objective.md",
     "Assignments/Assignments.base"
   ]
 }

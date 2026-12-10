@@ -23,7 +23,7 @@ let filenames = [];
 basenames.forEach((file) => {filenames.push(file.replace(/[A-Z][A-Z][A-Z]\d*[-]/, ""))});
 console.log(`${fileType} filenames:`, filenames);
 let names = [];
-filenames.forEach((file) => {names.push(file.replace("_", " "))});
+filenames.forEach((file) => { if (file != "Untitled") {names.push(file.replace("_", " "))}});
 console.log(`${fileType} names:`, names)
 <!-- get path of intended folder for storing note -->
 

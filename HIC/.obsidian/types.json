@@ -7,7 +7,7 @@
     "submission-deadline": "datetime",
     "date-start": "datetime",
     "date-deadline": "datetime",
-    "date": "datetime",
+    "date": "date",
     "identifier_number": "number",
     "identifier-number": "number",
     "count": "number"

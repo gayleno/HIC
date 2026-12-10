@@ -25,7 +25,7 @@ let filenames = [];
 basenames.forEach((file) => {filenames.push(file.replace(/[A-Z][A-Z][A-Z]\d*[-]/, ""))});
 console.log(`${fileType} filenames:`, filenames);
 let names = [];
-filenames.forEach((file) => {names.push(file.replace("_", " "))});
+filenames.forEach((file) => { if (file != "Untitled") {names.push(file.replace("_", " "))}});
 console.log(`${fileType} names:`, names)
 <!-- get path of intended folder for storing note -->
 
@@ -57,18 +57,19 @@ console.log("Stakeholder basenames", stakeholderBasenames)
 
 <!-- get information to generate file name and count number of files in relevant folder -->
 const inputs = await quickAddApi.requestInputs([
-	{id:`date`, label:`Date`, type:"date", defaultValue: "today"},
+	{id:`date`, label:`Date`, type:"date", defaultValue: "today", dateFormat: "YYYY-MM-DD"},
 	{id:`description`, label:`Description`, type:"textarea", placeholder:`Describe the ${fileTypeWords} specifically, but concisely.` },
-	{id:`stakeholders`, label:`Stakeholders in attendance`, type:"suggester", options: stakeholderBasenames, suggesterConfig: {multiSelect: true, returnArray: true}, allowCustomInput: false},
-	{id:`related_buc`, label:`Related Business Use Case`, type:"suggester", options: bucBasenames, suggesterConfig: {multiSelect: true, returnArray: true}, allowCustomInput: false},
-	{id:`related_puc`, label:`Related Product Use Case`, type:"suggester", options: pucBasenames, suggesterConfig: {multiSelect: true, returnArray: true}, allowCustomInput: false}
+	{id:`stakeholders`, label:`Stakeholders in attendance`, type:"suggester", options: stakeholderBasenames, suggesterConfig: {allowCustomInput: false, multiSelect: true, returnArray: true}},
+	{id:`related_buc`, label:`Related Business Use Case`, type:"suggester", options: bucBasenames, suggesterConfig: {allowCustomInput: false, multiSelect: true, returnArray: true}},
+	{id:`related_puc`, label:`Related Product Use Case`, type:"suggester", options: pucBasenames, suggesterConfig: {allowCustomInput: false, multiSelect: true, returnArray: true}}
 ],{
 title: `Capture ${fileTypeWords}`,
 description: `Enter details, then view the file in the ${fileTypePluralWords} folder.`
 });
+
+console.log(`date is ${inputs.date}`);
 filename = inputs.date.replaceAll("-","_").toString();
-filename = filename.replace(/[@][d][a][t][e][:]/, "")
-console.log(`filename is ${filename}`);
+
 
 let count = await tp.user.incrementCount(folderPath);
 console.log(`original count is ${count}`);

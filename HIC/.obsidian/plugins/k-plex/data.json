@@ -396,7 +396,7 @@
   ],
   "kplexInitialized": true,
   "startInPopout": false,
-  "lastActivePath": "Objectives/OBJ1-Check_success.md",
+  "lastActivePath": "Business_Events/EVT1-Customer_Orders_Pizza.md",
   "pinnedNodes": [],
   "periodicPinSettings": {
     "day": {
@@ -523,7 +523,7 @@
   "lastDrawingTemplatePath": null,
   "markdownTemplateFolder": "00-sys_tools/templates",
   "alsoWriteInverseOntology": false,
-  "startupIndexInfoBubbleSeen": false,
+  "startupIndexInfoBubbleSeen": true,
   "deletePromptInitialized": false,
   "confirmFileDelete": true,
   "confirmFolderDelete": true,
