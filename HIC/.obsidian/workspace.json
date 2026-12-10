@@ -11,14 +11,13 @@
             "id": "7a6edfc24b4db62d",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "bases",
               "state": {
-                "file": "00-sys_tools/templates/template-Stakeholder.md",
-                "mode": "source",
-                "source": false
+                "file": "Diagrams/Diagrams.base",
+                "viewName": "View"
               },
-              "icon": "lucide-file",
-              "title": "template-Stakeholder"
+              "icon": "lucide-table",
+              "title": "Diagrams"
             }
           }
         ]
@@ -192,10 +191,10 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "7a6edfc24b4db62d",
+  "active": "b7edd335a3505ba7",
   "lastOpenFiles": [
-    "Stakeholders/Untitled.md",
     "00-sys_tools/templates/template-Stakeholder.md",
+    "Stakeholders/Untitled.md",
     "00-sys_tools/templates/template-Risk.md",
     "00-sys_tools/templates/template-Product_Use_Case.md",
     "00-sys_tools/templates/template-Objective.md",
