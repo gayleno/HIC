@@ -109,7 +109,7 @@ d4ee176aaa12b25026ed480ccacdded2d703be05: [[screenshot-Obsidian_Vault_Manager-Va
 
 8f38fe5c616518ee0227d1fa4fbd65661bb9c2bf: [[screenshot-Github_Code-Open_with_Github_desktop.png]]
 
-a50f36ba2eb2b72c20c5c17f738e112a8fb61ab9: [[Pasted image 20261208172230.png]]
+a50f36ba2eb2b72c20c5c17f738e112a8fb61ab9: [[screenshot-Templater_Settings-Folder_templates.png]]
 
 %%
 ## Drawing

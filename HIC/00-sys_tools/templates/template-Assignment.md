@@ -35,9 +35,13 @@ console.log(`FolderPath is: ${folderPath}`);
 
 <!-- get information to generate file name and count number of files in relevant folder -->
 const inputs = await quickAddApi.requestInputs([
-	{id:`date_start`, label:`Release Date`, type:"date"},
-	{id:`date_deadline`, label:`Due Date`, type:"date"},
-	{id:`name`, label:`Assignment Name`, type:"text", placeholder:"e.g. Vision and Scope"}
+	{id:`name`, label:`Assignment Name`, type:"text", placeholder:"e.g. Vision and Scope"},
+	{id:`facilitator_communicator`, label:`Meeting Facilitator & Development Communicator`, type:"text", placeholder:"Enter teammate name"},
+	{id:`attendance_collator`, label:`Meeting Attendance Tracker & Development Collator`, type:"text", placeholder:"Enter teammate name"},
+	{id:`action_formatter`, label:`Meeting Action Identifier & Development Formatter`, type:"text", placeholder:"Enter teammate name"},	
+	{id:`scribe_researcher`, label:`Meeting Scribe & Development Researcher`, type:"text", placeholder:"IF TEAM OF 4: Enter teammate name"},
+	{id:`date_start`, label:`Assignment Release Date`, type:"date"},
+	{id:`date_deadline`, label:`Assignment Due Date`, type:"date"}
 ],{
 title: `Capture ${fileTypeWords}`,
 description: `Enter details, then view the file in the ${fileTypePluralWords} folder.`
@@ -76,7 +80,10 @@ tp.hooks.on_all_templates_executed(async () => {
 	    frontmatter["file-type"] = fileType;
         frontmatter["date-start"] = inputs.date_start;
         frontmatter["date-deadline"] = inputs.date_deadline;
-        frontmatter["noun"] = inputs.noun;
+        frontmatter["facilitator-communicator"] = inputs.facilitator_communicator;
+        frontmatter["attendance-collator"] = inputs.attendance_collator;
+        frontmatter["action-formatter"] = inputs.action_formatter;
+        frontmatter["scribe-researcher"] = inputs.scribe_researcher;
         frontmatter["identifier"] = identifier;
         frontmatter["count"] = newCount;
         frontmatter["tags"] = tags;
