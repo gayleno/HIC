@@ -1,23 +1,20 @@
 {
   "main": {
-    "id": "7857bfb312197c91",
+    "id": "abd56ce3d270a6c4",
     "type": "split",
     "children": [
       {
-        "id": "8dfee729226d1103",
+        "id": "7e614047100079b6",
         "type": "tabs",
         "children": [
           {
-            "id": "7a6edfc24b4db62d",
+            "id": "f286c624b9872b76",
             "type": "leaf",
             "state": {
-              "type": "bases",
-              "state": {
-                "file": "Diagrams/Diagrams.base",
-                "viewName": "View"
-              },
-              "icon": "lucide-table",
-              "title": "Diagrams"
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "Graph view"
             }
           }
         ]
@@ -26,15 +23,15 @@
     "direction": "vertical"
   },
   "left": {
-    "id": "36f62ec6f10349d3",
+    "id": "0d56d51483624d03",
     "type": "split",
     "children": [
       {
-        "id": "5bc9e9e34ab14eda",
+        "id": "7b53caa04a709e0f",
         "type": "tabs",
         "children": [
           {
-            "id": "b7edd335a3505ba7",
+            "id": "3df1de880cdc3ca8",
             "type": "leaf",
             "state": {
               "type": "file-explorer",
@@ -49,7 +46,7 @@
             }
           },
           {
-            "id": "3763c1057900dad6",
+            "id": "44f45887c3037753",
             "type": "leaf",
             "state": {
               "type": "search",
@@ -66,7 +63,7 @@
             }
           },
           {
-            "id": "e5669f6535a6fab6",
+            "id": "836e0731139f3d5e",
             "type": "leaf",
             "state": {
               "type": "bookmarks",
@@ -82,23 +79,22 @@
       }
     ],
     "direction": "horizontal",
-    "width": 252.5
+    "width": 300
   },
   "right": {
-    "id": "3cf82de09913f051",
+    "id": "3c16640b6733d806",
     "type": "split",
     "children": [
       {
-        "id": "262715b67cd59e21",
+        "id": "f3ed596152836c4e",
         "type": "tabs",
         "children": [
           {
-            "id": "88931bb3d3c936e0",
+            "id": "98d42562a4d1844d",
             "type": "leaf",
             "state": {
               "type": "backlink",
               "state": {
-                "file": "README.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -112,12 +108,11 @@
             }
           },
           {
-            "id": "b9b9be2b395c2308",
+            "id": "c60087005a6cd42f",
             "type": "leaf",
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "README.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -126,7 +121,7 @@
             }
           },
           {
-            "id": "4fa257185f3a50b6",
+            "id": "868931fb0337a5ea",
             "type": "leaf",
             "state": {
               "type": "tag",
@@ -141,7 +136,7 @@
             }
           },
           {
-            "id": "0e8e037414b62c6d",
+            "id": "b98560c8feba444e",
             "type": "leaf",
             "state": {
               "type": "all-properties",
@@ -155,12 +150,11 @@
             }
           },
           {
-            "id": "c997b4334d18584f",
+            "id": "f4410f2bb9fe3c34",
             "type": "leaf",
             "state": {
               "type": "outline",
               "state": {
-                "file": "README.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -180,64 +174,24 @@
     "hiddenItems": {
       "switcher:Open quick switcher": false,
       "graph:Open graph view": false,
-      "canvas:Create new canvas": false,
+      "canvas:Create new canvas": true,
       "daily-notes:Open today's daily note": true,
       "templates:Insert template": true,
       "command-palette:Open command palette": false,
       "bases:Create new base": true,
       "templater-obsidian:Templater": false,
       "obsidian-excalidraw-plugin:New drawing": false,
-      "k-plex:Open K-Plex canvas": false,
-      "obsidian-git:Open Git source control": false
+      "k-plex:Open K-Plex canvas": false
     }
   },
-  "active": "b7edd335a3505ba7",
+  "active": "f286c624b9872b76",
   "lastOpenFiles": [
-    "00-sys_tools/templates/template-Stakeholder.md",
-    "Stakeholders/Untitled.md",
     "00-sys_tools/templates/template-Risk.md",
-    "00-sys_tools/templates/template-Product_Use_Case.md",
-    "00-sys_tools/templates/template-Objective.md",
-    "00-sys_tools/templates/template-Non_Functional_Requirement.md",
-    "00-sys_tools/templates/template-Meeting.md",
-    "00-sys_tools/templates/template-Glossary_Record.md",
-    "00-sys_tools/templates/template-Functional_Requirement.md",
-    "00-sys_tools/templates/template-Excalidraw.md",
-    "00-sys_tools/templates/template-Diagram_Use_Case.md",
-    "00-sys_tools/templates/template-Diagram_Context.md",
-    "00-sys_tools/templates/template-Constraint.md",
     "00-sys_tools/templates/template-Assignment.md",
-    "00-sys_tools/templates/template-Business_Event.md",
-    "00-sys_tools/templates/template-Business_Rule.md",
-    "00-sys_tools/templates/template-Business_Use_Case.md",
-    "00-sys_tools/templates/template-Data_Dictionary_Record.md",
-    "Data_Dictionary_Records/Untitled.md",
-    "Data_Dictionary_Records/DAT1-Recrod.md",
-    "Business_Events/EVT1-__.md",
-    "Meetings/MTG1-2026_12_10.md",
-    "Meetings/MTG4-2026_12_10.md",
-    "Meetings/MTG3-2026_12_10.md",
-    "Meetings/MTG2-2026_12_10.md",
-    "Meetings/Untitled 1.md",
-    "Diagrams/Diagrams.base",
-    "00-sys_tools/attachments/Pasted image 20261208172230.png",
-    "Diagrams/Use_Case/Use_Case.base",
-    "Diagrams/Use_Case",
-    "Diagrams/Context/Context.base",
-    "00-sys_tools/attachments/screenshot-Templater_Settings-Folder_templates.png",
-    "Diagrams/Context",
-    "00-sys_tools/attachments/screenshot-Templater_Settings-Folder_Templates.png",
-    "00-sys_tools/attachments/screenshot-Templater_Settings.png",
-    "00-sys_tools/attachments/screenshot-Github_Use_this_Template-Create_a_new_repository.png",
-    "00-sys_tools/attachments/screenshot-Obsidian_Vault_Manager-Open_folder_as_vault.png",
-    "00-sys_tools/attachments/screenshot-Github_Desktop-clone_a_repository.png",
-    "00-sys_tools/attachments/screenshot-Github_Code-Open_with_Github_desktop.png",
-    "00-sys_tools/attachments/screenshot-Github-Use_this_Template.png",
-    "00-sys_tools/attachments/screenshot-Obsidian_Vault_Manager-Vault_path.png",
-    "00-sys_tools/libraries/local-library.excalidrawlib",
-    "Objectives/Untitled",
-    "00-sys_tools/external",
-    "00-sys_tools/archive",
-    "Assignments/Assignments.base"
+    "Glossary_Records/GLS1-Gather.md",
+    "Business_Use_Cases/BUC1-Receiving_Orders.md",
+    "Product_Use_Cases/PUC1-Processing_Transactions.md",
+    "Assignments/Untitled.md",
+    "Business_Use_Cases/Untitled"
   ]
 }

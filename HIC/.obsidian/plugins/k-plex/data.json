@@ -522,7 +522,7 @@
   "newNodeCreationTab": null,
   "lastDrawingTemplatePath": null,
   "markdownTemplateFolder": "00-sys_tools/templates",
-  "alsoWriteInverseOntology": false,
+  "alsoWriteInverseOntology": true,
   "startupIndexInfoBubbleSeen": true,
   "deletePromptInitialized": false,
   "confirmFileDelete": true,

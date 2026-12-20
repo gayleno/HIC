@@ -3,6 +3,9 @@
   "promptDelete": false,
   "attachmentFolderPath": "00-sys_tools/attachments",
   "userIgnoreFilters": [
-    "00-sys_tools/"
+    "00-sys_tools/",
+    "/.*\\.base/",
+    "/.*screenshot-set_up/",
+    "/.*README/"
   ]
 }

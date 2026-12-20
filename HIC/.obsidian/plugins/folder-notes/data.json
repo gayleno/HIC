@@ -80,7 +80,7 @@
   "excludeFolderDefaultSettings": {
     "type": "folder",
     "path": "",
-    "id": "14c97a99-410d-441b-9ff3-d9e877bb60e0",
+    "id": "bf0f0a76-a7ee-429d-bad7-c723b8ae7ea5",
     "subFolders": true,
     "disableSync": true,
     "disableAutoCreate": true,
@@ -96,7 +96,7 @@
   "excludePatternDefaultSettings": {
     "type": "pattern",
     "path": "",
-    "id": "f2f88a80-3931-41ae-bdc9-49d519e38dee",
+    "id": "4c661da5-8f8b-4ca2-8aef-36c9ebcfe093",
     "subFolders": true,
     "includeSubfolders": false,
     "disableSync": true,
