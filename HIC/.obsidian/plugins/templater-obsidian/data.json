@@ -73,6 +73,10 @@
     {
       "folder": "Stakeholders",
       "template": "00-sys_tools/templates/template-Stakeholder.md"
+    },
+    {
+      "folder": "Team_Member_Evaluations",
+      "template": "00-sys_tools/templates/template-Team_Member_Eval.md"
     }
   ],
   "file_templates": [],

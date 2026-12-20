@@ -34,7 +34,7 @@ console.log(`FolderPath is: ${folderPath}`);
 
 const bucFiles = app.vault.getMarkdownFiles()
 	.filter((file) => file.path.startsWith(`Business_Use_Cases`))
-console.log(`bucFiles:`, pucFiles)
+console.log(`bucFiles:`, bucFiles)
 let bucBasenames = [];
 bucFiles.forEach((file) => {bucBasenames.push(file.basename)});
 console.log(`BUC basenames:`, bucBasenames)

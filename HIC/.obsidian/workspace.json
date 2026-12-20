@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "00-sys_tools/templates/template-Assignment.md",
+                "file": "00-sys_tools/templates/template-Team_Member_Eval.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "template-Assignment"
+              "title": "template-Team_Member_Eval"
             }
           }
         ]
@@ -190,15 +190,38 @@
   },
   "active": "f286c624b9872b76",
   "lastOpenFiles": [
-    "Assignments/Untitled.md",
-    "00-sys_tools/templates/template-Assignment.md",
+    "Team_Member_Evaluations/TME2--.md",
+    "00-sys_tools/templates/template-Team_Member_Eval.md",
+    "Team_Member_Evaluations/TME1--.md",
+    "Stakeholders/STK1-.md",
+    "Risks/RSK1-.md",
+    "Product_Use_Cases/PUC1-_.md",
+    "Objectives/OBJ1-.md",
+    "Meetings/MTG1-2026_12_19.md",
+    "Glossary_Records/GLS1-.md",
+    "Functional_Requirements/FUN1-.md",
+    "Diagrams/Use_Case/Untitled.md",
+    "Diagrams/Context/Untitled.md",
+    "Data_Dictionary_Records/DAT1-.md",
+    "Constraints/CNS1-.md",
+    "Business_Use_Cases/BUC1-_.md",
+    "Business_Rules/RUL1-.md",
+    "Business_Events/EVT1-__.md",
     "Assignments/ASN1-Vision_and_Scope.md",
+    "00-sys_tools/templates/template-Non_Functional_Requirement.md",
+    "Non_Functional_Requirements/NFR1-.md",
+    "Non_Functional_Requirements/Untitled.md",
+    "Team_Member_Evaluations/TME3-1-Vision_and_Scope-Gaylen_Sturko.md",
+    "Team_Member_Evaluations/TME7-ASN1-Gaylen_Sturko.md",
+    "Team_Member_Evaluations/TME6-ASN1,Vision_and_Scope-Gaylen_Sturko.md",
+    "Team_Member_Evaluations/TME5--Gaylen_Sturko.md",
+    "Team_Member_Evaluations/TME4-ASN1-Vision_and_Scope-Gaylen_Sturko.md",
+    "Product_Use_Cases/Product_Use_Cases.base",
+    "Team_Member_Evaluations/Team_Member_Evaluations.base",
+    "Stakeholders/Stakeholders.base",
+    "Team_Member_Evaluations",
     "00-sys_tools/attachments/screenshot-Templater_Settings-Folder_templates.png",
     "00-sys_tools/attachments/screenshot-Templater_Settings-Folder_templates.png",
-    "00-sys_tools/templates/template-Risk.md",
-    "Glossary_Records/GLS1-Gather.md",
-    "Business_Use_Cases/BUC1-Receiving_Orders.md",
-    "Product_Use_Cases/PUC1-Processing_Transactions.md",
     "Business_Use_Cases/Untitled"
   ]
 }
