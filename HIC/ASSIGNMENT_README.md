@@ -1,0 +1,63 @@
+## Project Context
+The course simulates an ongoing project where, as a team, you engage with your client - the CEO of a fictional company called Harmonized Impact Canada (played by your instructor). It is the job of your team to learn about the client, their vision, the work they perform, and the impacts they create for their clients/customers/users. Over the five assessments, you will discover the background of the organization, objectives they use to quantify success, and a problem they are facing; identify risks and the current phase of the project; identify and dive into specific Business Use Cases; determine what Product Use Cases support the performance of the BUCs; and discover Functional/Nonfunctional Requirements so the system can be enhanced in alignment with constraints and objectives. Each assignment will build on the knowledge you have previously gathered, so engaging consistently and capturing reliable notes is critically important.
+## Your Roles
+Imagine you are a Business Analyst who works for a consultancy, with a team of other Business Analysts. Your team is more effective than a solo analyst because each member recognizes collaboration is necessary to overcome inherent bias, leading to increased consideration of diverse perspectives in search of value aligned with stakeholder needs. Each team member uses all of the tools in their toolbox to contribute however they can. Your team consults with a client to identify requirements that support the development of business systems, which aid the client in performing the processes of their work.
+
+Your organization has certain basic expectations of their BA teams, described as basic team member requirements below. In addition to the basic requirements, your team has recognized the importance of clearly defined roles and responsibilities for meetings and development of assignment deliverables (defined below). You have recognized that without clearly defined roles and responsibilities, your team may rely too heavily on an individual member - or an individual member may not engage in the collaborative process. Your role on each assignment rotates so that you perform each role by the end of the semester, adding tools to your toolbox and widening the perspective through which you are able to view the work necessary to complete a project.
+
+For teams of 3, development roles include [[Collator]], [[Communicator]], and [[Formatter]]. Teams of 4 add a [[Researcher]].
+
+Meeting roles for teams of 3 are [[Action Identifier]], [[Attendance Tracker]], and [[Meeting Facilitator]]. Teams of 4 add a [[Meeting Scribe]].
+
+>[!warning] Your team should begin by identifying who will play each role for each assignment.
+### Fulfilling Role Requirements
+You are responsible for fulfilling your requirements: as a team member; in your designated meeting role; in your designated development role. You will collaborate with your team to produce a single final deliverable for each assignment. This single deliverable will be evaluated against the rubric, and the team will receive a team mark. You are held accountable for fulfilling the requirements of your assignment roles because your personal mark is derived from the team mark and your assignment Peer Evaluation Multiplier. It is assumed you will fulfill your role requirements, so your Peer Evaluation Multiplier starts at 1.00 for each assignment. Failing to meet requirements results in deductions from your Peer Evaluation Multiplier for that assignment.
+
+>[!summary] Summary:
+>1. Attend meetings on time.
+>2. Perform required tasks for assignment meeting role.
+>3. Perform required tasks for assignment development role.
+>4. Capture information during client interviews.
+>5. Create a complete initial draft 7 days prior to assignment due date.
+>6. Collaborate with teammates to develop understanding.
+>7. Iteratively develop assignment to strengthen submission.
+>8. 🎉
+
+## Basic Team Member Requirements
+Basic requirements begin with [[Attending Meetings]] - active engagement is necessary to succeed. 
+
+During meetings with your team, you will contribute to your team's effectiveness at [[Eliciting Information]] by helping to generate a list of questions which is used by your team's communicator during client engagement. 
+
+During client engagement, you are expected to be [[Capturing Information]] as you discover it.  You cannot rely on your teammates to capture client information for you - you are expected to capture your own information, so you can contribute to your team's collaborative process.
+
+This process involves [[Iterating Documentation|Iterative Development of Documentation]], meaning you will create a very rough first draft of the entire assignment at least 7 days before the assignment deadline. This rough draft is used by your team's collator to gather the team's ideas for discussion at the following team meeting.
+
+>[!notes] Summary of Basic Requirements:
+>1. [[Attending Meetings]]
+>2. [[Eliciting Information]]
+>3. [[Capturing Information]]
+>4. [[Iterating Documentation]]
+## Development Role Requirements
+
+>[!example] Development roles:
+>1. [[Collator]]
+>2. [[Communicator]]
+>3. [[Formatter]]
+>4. [[Researcher]]
+
+## Meeting Role Requirements
+
+>[!example] Meeting roles:
+>1. [[Action Identifier]]
+>2. [[Attendance Tracker]]
+>3. [[Meeting Facilitator]]
+>4. [[Meeting Scribe]]
+## Assignment Specific Instructions
+Refer to the appropriate assignment-specific instructions to understand the purpose of your current assignment
+
+>[!example] Assignment instructions:
+>1. [[Instructions - Assignment 1 - Vision and Scope]]
+>2. [[Instructions - Assignment 2 - Risk and Analysis and Phase Document]]
+>3. [[Instructions - Assignment 3 - Current State Business Requirements]]
+>4. [[Instructions - Assignment 4 - Future State Business and Product Requirements]]
+>5. [[Instructions - Assignment 5 - Functional and Non-functional Requirements]]

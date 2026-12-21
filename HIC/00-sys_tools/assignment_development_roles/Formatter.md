@@ -3,7 +3,7 @@ role-type: Development
 ---
 ## Role Tasks
 1. Leads discussion of gathered ideas at first meeting after assignment document file is created.
-2. Updates assignment document file to represent a cohesive team draft during discussion of gathered ideas, then pushes file to team's Github repository no more than 1 hour after scheduled meeting completion.
-3. Verifies consensus with team, then pushes finalized file to team's Github repository no later than 11:59pm on the assignment due date.
+2. Updates assignment document file to represent a cohesive team draft during discussion of gathered ideas, then pushes file to team's Github repository main branch no more than 1 hour after scheduled meeting completion.
+3. Verifies consensus with team, then pushes finalized file to team's Github repository main branch no later than 11:59pm on the assignment due date.
 
 >[!caution] 0.05 deduction from relevant individual's assignment Peer Evaluation Multiplier each time a requirement is missed

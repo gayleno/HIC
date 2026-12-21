@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "00-sys_tools/assignment_basic_roles/Capturing Information.md",
+                "file": "00-sys_tools/assignment_instructions/Instructions - Assignment 5 - Functional and Non-functional Requirements.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Capturing Information"
+              "title": "Instructions - Assignment 5 - Functional and Non-functional Requirements"
             }
           }
         ]
@@ -189,19 +189,29 @@
   },
   "active": "f286c624b9872b76",
   "lastOpenFiles": [
-    "00-sys_tools/assignment_basic_roles/Attending Meetings.md",
-    "README.md",
-    "00-sys_tools/assignment_basic_roles/Capturing Information.md",
-    "00-sys_tools/assignment_basic_roles/Iterating Documentation.md",
-    "00-sys_tools/assignment_basic_roles/Eliciting Information.md",
-    "00-sys_tools/assignment_development_roles/Collator.md",
-    "00-sys_tools/assignment_meeting_roles/Action Identifier.md",
-    "00-sys_tools/assignment_meeting_roles/Meeting Scribe.md",
-    "00-sys_tools/assignment_meeting_roles/Meeting Facilitator.md",
-    "00-sys_tools/assignment_meeting_roles/Attendance Tracker.md",
+    "00-sys_tools/assignment_instructions/Instructions - Assignment 4 - Future State Business and Product Requirements.md",
+    "00-sys_tools/assignment_instructions/Instructions - Assignment 3 - Current State Business Requirements.md",
+    "00-sys_tools/assignment_instructions/Instructions - Assignment 2 - Risk and Analysis and Phase Document.md",
+    "00-sys_tools/assignment_instructions/Instructions - Assignment 1 - Vision and Scope.md",
+    "ASSIGNMENT_README.md",
+    "00-sys_tools/assignment_instructions/Instructions - Assignment 5 - Functional and Non-functional Requirements.md",
     "00-sys_tools/assignment_development_roles/Researcher.md",
     "00-sys_tools/assignment_development_roles/Formatter.md",
     "00-sys_tools/assignment_development_roles/Communicator.md",
+    "00-sys_tools/assignment_development_roles/Collator.md",
+    "00-sys_tools/assignment_basic_roles/Iterating Documentation.md",
+    "00-sys_tools/assignment_basic_roles/Eliciting Information.md",
+    "00-sys_tools/assignment_basic_roles/Capturing Information.md",
+    "README.md",
+    "00-sys_tools/assignment_meeting_roles/Attendance Tracker.md",
+    "00-sys_tools/assignment_instructions",
+    "00-sys_tools/assignment_meeting_roles/assignment_meeting_roles.base",
+    "00-sys_tools/assignment_development_roles/assignment_development_roles.base",
+    "00-sys_tools/assignment_basic_roles/assignment_basic_roles.base",
+    "00-sys_tools/assignment_basic_roles/Attending Meetings.md",
+    "00-sys_tools/assignment_meeting_roles/Action Identifier.md",
+    "00-sys_tools/assignment_meeting_roles/Meeting Scribe.md",
+    "00-sys_tools/assignment_meeting_roles/Meeting Facilitator.md",
     "00-sys_tools/assignment_basic_roles/Iterat.md",
     "00-sys_tools/assignment_development_roles",
     "00-sys_tools/assignment_basic_roles",
@@ -213,17 +223,9 @@
     "Stakeholders/STK1-.md",
     "Risks/RSK1-.md",
     "Product_Use_Cases/PUC1-_.md",
-    "Objectives/OBJ1-.md",
-    "Meetings/MTG1-2026_12_19.md",
-    "Glossary_Records/GLS1-.md",
-    "Functional_Requirements/FUN1-.md",
-    "Diagrams/Use_Case/Untitled.md",
-    "Diagrams/Context/Untitled.md",
     "Product_Use_Cases/Product_Use_Cases.base",
     "Team_Member_Evaluations/Team_Member_Evaluations.base",
-    "Team_Member_Evaluations",
     "00-sys_tools/attachments/screenshot-Templater_Settings-Folder_templates.png",
-    "00-sys_tools/attachments/screenshot-Templater_Settings-Folder_templates.png",
-    "Business_Use_Cases/Untitled"
+    "00-sys_tools/attachments/screenshot-Templater_Settings-Folder_templates.png"
   ]
 }

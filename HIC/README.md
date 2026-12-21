@@ -55,3 +55,4 @@
 > 18. Reopen Obsidian Settings if window was closed
 > 19. Modify Templater settings according to screenshots in README Excalidraw
 > 20. Modify Excalidraw settings according to screenshots in README Excalidraw
+> 21. Set up a fork in Github desktop, to keep the information you personally capture.
