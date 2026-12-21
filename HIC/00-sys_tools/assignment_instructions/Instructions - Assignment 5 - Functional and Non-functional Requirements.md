@@ -3,7 +3,14 @@ tags:
   - assignment-instructions
 ---
 ## Directions
-Identify specific functional and nonfunctional requirements so the system can be built. Functional requirements capture what the system does, while the nonfunctional requirements describe how the capabilities need to work or function. Nonfunctional requirements also connect to constraints, so the constraints are considered when carrying out the project. Business Rules should be considered to identify requirements.
+
+> [!caution] If your team mark on Assignment 3 was less than 80%, work with the client to recognize what updates need to be made before proceeding into Assignment 4.
+
+In [[Instructions - Assignment 3 - Current State Business Requirements|Assignment 3]], you identified Business Requirements from Business Use Case steps. In [[Instructions - Assignment 4 - Future State Business and Product Requirements|Assignment 4]], you identified Functional Requirements from the steps of Product Use Cases. You may have also identified some key Nonfunctional requirements along the way, especially in terms of mitigating risks ([[Instructions - Assignment 2 - Risk and Analysis and Phase Document|Assignment 2]]), using specific terminology ([[Instructions - Assignment 3 - Current State Business Requirements|Assignment 3]]), and operating within the project's mandated constraints ([[Instructions - Assignment 4 - Future State Business and Product Requirements|Assignment 4]]).
+
+In Assignment 5, you will identify specific functional and nonfunctional requirements so the system can be built to support the execution of the targeted Business and Product Use Cases. Identify Business Rules, to understand requirements about designing a solution that complies with organizational processes. Identify Fit Criteria for each requirement, so the requirements can be evaluated to determine if they have been satisfied. Prioritize each requirement, so that the importance of each requirement is clearly understood in the event of change to the project. Record the originator for each requirement, to capture traceability about the source of each requirement. 
+
+Maintain consistent formatting, use wikilinks ([[]]) to link to detailed documents, update previous sections to align with client expectations, and validate that all unique IDs within the vault are unique and clearly indicate the type of information they identify.
 
 >[!success] Required sections in Assignment 5 Business Requirements Document file:
 >1 Project Purpose
@@ -49,7 +56,7 @@ Identify specific functional and nonfunctional requirements so the system can be
 ## Required Tasks
 1. Develop your work through the Obsidian vault you set up at the beginning of the semester. 
 2. Create your own fork for this assignment within your team's Github repository.
-3. Regularly push your work to your the fork you created within your team's Github repository. 
+3. Regularly push your work to the fork you created within your team's Github repository. 
 4. Perform your [[ASSIGNMENT_README#Basic Team Member Requirements|Basic Team Member Requirements]].
 5. Perform the relevant [[ASSIGNMENT_README#Development Role Requirements|Development Role Requirements]] for your assigned role.
 6. Perform the relevant [[ASSIGNMENT_README#Meeting Role Requirements|Meeting Role Requirements]] for your assigned role.

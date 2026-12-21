@@ -4,6 +4,16 @@ tags:
 ---
 ## Directions
 
+> [!caution] If your team mark on Assignment 3 was less than 80%, work with the client to recognize what updates need to be made before proceeding into Assignment 4.
+
+In [[Instructions - Assignment 3 - Current State Business Requirements|Assignment 3]], you transformed the Vision and Scope document into the start of a Business Requirements document - identifying key business needs and how the business responds to those needs. 
+
+In Assignment 4, identify how a technical product may be crafted that provides value by allowing the organization to respond to business needs more effectively. Discover and document the current technical environment to understand how to facilitate change in support of stakeholder needs. Identify solution, implementation, schedule, and budget constraints within which the project must be completed, so you understand how to craft a solution that considers the necessary stakeholders but remains within the organization's capacity for change.
+
+Lock in the scope of the product for this project and specify limitations which limit the value of the product, but cannot be changed within this project. Document the steps taken by actors who engage with the product and what the product does in response, to satisfy their needs. Determine what capabilities the system must have to develop Product Use Cases, then turn those capabilities into Functional Requirements to save time for Assignment 5.
+
+Maintain consistent formatting, use wikilinks ([[]]) to link to detailed documents, update previous sections to align with client expectations, and validate that all unique IDs within the vault are unique and clearly indicate the type of information they identify.
+
 >[!success] Required sections in Assignment 4 Business Requirements Document file:
 >1 Project Purpose
 >- 1.1 Updated Background and Problem Statements
@@ -33,7 +43,7 @@ tags:
 ## Required Tasks
 1. Develop your work through the Obsidian vault you set up at the beginning of the semester. 
 2. Create your own fork for this assignment within your team's Github repository.
-3. Regularly push your work to your the fork you created within your team's Github repository. 
+3. Regularly push your work to the fork you created within your team's Github repository. 
 4. Perform your [[ASSIGNMENT_README#Basic Team Member Requirements|Basic Team Member Requirements]].
 5. Perform the relevant [[ASSIGNMENT_README#Development Role Requirements|Development Role Requirements]] for your assigned role.
 6. Perform the relevant [[ASSIGNMENT_README#Meeting Role Requirements|Meeting Role Requirements]] for your assigned role.

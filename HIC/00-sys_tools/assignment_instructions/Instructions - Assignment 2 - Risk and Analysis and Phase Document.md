@@ -4,6 +4,20 @@ tags:
 ---
 ## Directions
 
+> [!caution] If your team mark on Assignment 1 was less than 80%, work with the client to recognize what updates need to be made before proceeding into Assignment 2.
+
+In [[Instructions - Assignment 1 - Vision and Scope|Assignment 1]], you worked with an organization to begin creating a Vision and Scope document - identifying the organization's vision and expectations for how well the project addresses stakeholder needs in alignment with that vision. You identified root causes that could lead to misalignment in operational processes and impact the organization's ability to work toward their vision.
+
+In Assignment 2, identify risks that may occur which could prevent the project from achieving the objectives that were defined. Clearly define specific risks, then analyze each risk to determine its likelihood and impact, and give a rating on a scale from 1-5. Include your analysis as justification for the ratings you determine.
+
+ Determine if the client organization has a risk management strategy - and if so - if there are requirements for how the organization responds to certain risks. Organizational requirements for risk management may indicate appropriate response levels in terms of avoidance, mitigation, and management for risks of varying impacts and likelihoods. Identify step-by-step contingency plans which can be initiated to manage the impact of a risk, should it materialize.
+
+Within the context you have identified, define the vision of the product - the product vision should align with the organizational mission, but focus on the types of operational outcomes that address the problem you identified in Assignment 1.  The vision clearly describes how a (yet-to-be imagined) solution addresses the organization's need and creates measurable value for stakeholders.
+
+Identify and document the core capabilities of the product - what is the minimum viable product that could be created, which would fulfill the vision? Determine which features and capabilities would be nice but are not essential, then identify if those capabilities are excluded by choice, or if there is some limitation in place preventing them. Visualize the scope of the project and the in-scope capabilities using a Product Use Case diagram.
+
+Maintain consistent formatting, use wikilinks ([[]]) to link to detailed documents, update previous sections to align with client expectations, and validate that all unique IDs within the vault are unique and clearly indicate the type of information they identify.
+
 >[!success] Required sections in Assignment 2 Vision and Scope Document file:
 >**1 Business Need**
 >- 1.1 Updated Background and Problem Statements
@@ -20,7 +34,7 @@ tags:
 ## Required Tasks
 1. Develop your work through the Obsidian vault you set up at the beginning of the semester. 
 2. Create your own fork for this assignment within your team's Github repository.
-3. Regularly push your work to your the fork you created within your team's Github repository. 
+3. Regularly push your work to the fork you created within your team's Github repository. 
 4. Perform your [[ASSIGNMENT_README#Basic Team Member Requirements|Basic Team Member Requirements]].
 5. Perform the relevant [[ASSIGNMENT_README#Development Role Requirements|Development Role Requirements]] for your assigned role.
 6. Perform the relevant [[ASSIGNMENT_README#Meeting Role Requirements|Meeting Role Requirements]] for your assigned role.

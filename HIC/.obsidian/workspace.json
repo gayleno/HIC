@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "00-sys_tools/assignment_instructions/Instructions - Assignment 5 - Functional and Non-functional Requirements.md",
+                "file": "00-sys_tools/assignment_instructions/Instructions - Assignment 4 - Future State Business and Product Requirements.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Instructions - Assignment 5 - Functional and Non-functional Requirements"
+              "title": "Instructions - Assignment 4 - Future State Business and Product Requirements"
             }
           }
         ]
@@ -189,12 +189,12 @@
   },
   "active": "f286c624b9872b76",
   "lastOpenFiles": [
+    "00-sys_tools/assignment_instructions/Instructions - Assignment 5 - Functional and Non-functional Requirements.md",
     "00-sys_tools/assignment_instructions/Instructions - Assignment 4 - Future State Business and Product Requirements.md",
     "00-sys_tools/assignment_instructions/Instructions - Assignment 3 - Current State Business Requirements.md",
     "00-sys_tools/assignment_instructions/Instructions - Assignment 2 - Risk and Analysis and Phase Document.md",
     "00-sys_tools/assignment_instructions/Instructions - Assignment 1 - Vision and Scope.md",
     "ASSIGNMENT_README.md",
-    "00-sys_tools/assignment_instructions/Instructions - Assignment 5 - Functional and Non-functional Requirements.md",
     "00-sys_tools/assignment_development_roles/Researcher.md",
     "00-sys_tools/assignment_development_roles/Formatter.md",
     "00-sys_tools/assignment_development_roles/Communicator.md",
