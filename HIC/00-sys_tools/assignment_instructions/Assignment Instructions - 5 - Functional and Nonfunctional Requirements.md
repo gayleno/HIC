@@ -1,12 +1,17 @@
 ---
+fileType: Assignment Instructions
+assignmentNumber: 5
+name: Functional and Nonfunctional Requirements
+course: ITBA2001
 tags:
   - assignment-instructions
+  - ITBA2001
 ---
 ## Directions
 
 > [!caution] If your team mark on Assignment 3 was less than 80%, work with the client to recognize what updates need to be made before proceeding into Assignment 4.
 
-In [[Instructions - Assignment 3 - Current State Business Requirements|Assignment 3]], you identified Business Requirements from Business Use Case steps. In [[Instructions - Assignment 4 - Future State Business and Product Requirements|Assignment 4]], you identified Functional Requirements from the steps of Product Use Cases. You may have also identified some key Nonfunctional requirements along the way, especially in terms of mitigating risks ([[Instructions - Assignment 2 - Risk and Analysis and Phase Document|Assignment 2]]), using specific terminology ([[Instructions - Assignment 3 - Current State Business Requirements|Assignment 3]]), and operating within the project's mandated constraints ([[Instructions - Assignment 4 - Future State Business and Product Requirements|Assignment 4]]).
+In [[Assignment Instructions - 3 - Current State Business Requirements|Assignment 3]], you identified Business Requirements from Business Use Case steps. In [[Assignment Instructions - 4 - Future State Business and Product Requirements|Assignment 4]], you identified Functional Requirements from the steps of Product Use Cases. You may have also identified some key Nonfunctional requirements along the way, especially in terms of mitigating risks ([[Assignment Instructions - 2 - Risk and Analysis and Phase Document|Assignment 2]]), using specific terminology ([[Assignment Instructions - 3 - Current State Business Requirements|Assignment 3]]), and operating within the project's mandated constraints ([[Assignment Instructions - 4 - Future State Business and Product Requirements|Assignment 4]]).
 
 In Assignment 5, you will identify specific functional and nonfunctional requirements so the system can be built to support the execution of the targeted Business and Product Use Cases. Identify Business Rules, to understand requirements about designing a solution that complies with organizational processes. Identify Fit Criteria for each requirement, so the requirements can be evaluated to determine if they have been satisfied. Prioritize each requirement, so that the importance of each requirement is clearly understood in the event of change to the project. Record the originator for each requirement, to capture traceability about the source of each requirement. 
 

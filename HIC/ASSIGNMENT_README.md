@@ -1,3 +1,6 @@
+---
+fileType: README
+---
 ## Project Context
 The course simulates an ongoing project where, as a team, you engage with your client - the CEO of a fictional company called Harmonized Impact Canada (played by your instructor). It is the job of your team to learn about the client, their vision, the work they perform, and the impacts they create for their clients/customers/users. Over the five assessments, you will discover the background of the organization, objectives they use to quantify success, and a problem they are facing; identify risks and the current phase of the project; identify and dive into specific Business Use Cases; determine what Product Use Cases support the performance of the BUCs; and discover Functional/Nonfunctional Requirements so the system can be enhanced in alignment with constraints and objectives. Each assignment will build on the knowledge you have previously gathered, so engaging consistently and capturing reliable notes is critically important.
 ## Your Roles
@@ -56,8 +59,8 @@ This process involves [[Iterating Documentation|Iterative Development of Documen
 Refer to the appropriate assignment-specific instructions to understand the purpose of your current assignment
 
 >[!example] Assignment instructions:
->1. [[Instructions - Assignment 1 - Vision and Scope]]
->2. [[Instructions - Assignment 2 - Risk and Analysis and Phase Document]]
->3. [[Instructions - Assignment 3 - Current State Business Requirements]]
->4. [[Instructions - Assignment 4 - Future State Business and Product Requirements]]
->5. [[Instructions - Assignment 5 - Functional and Non-functional Requirements]]
+>1. [[Assignment Instructions - 1 - Vision and Scope|Assignment 1 - Vision and Scope]]
+>2. [[Assignment Instructions - 2 - Risk and Analysis and Phase Document|Assignment 2 - Risk Analysis and Phase Document]]
+>3. [[Assignment Instructions - 3 - Current State Business Requirements|Assignment 3 - Current State Business Requirements]]
+>4. [[Assignment Instructions - 4 - Future State Business and Product Requirements|Assignment 4 - Future State Business and Product Requirements]]
+>5. [[Assignment Instructions - 5 - Functional and Nonfunctional Requirements|Assignment 5 - Functional and Nonfunctional Requirements]]

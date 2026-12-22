@@ -92,7 +92,7 @@ tags.push(fileType.toLowerCase())
 tp.hooks.on_all_templates_executed(async () => {
     const file = tp.file.find_tfile(tp.file.path(true));
     await tp.app.fileManager.processFrontMatter(file, (frontmatter) => {
-        frontmatter["file-type"] = fileType;
+        frontmatter["fileType"] = fileType;
         frontmatter["name"] = inputs.name;
         frontmatter["description"] = inputs.description;
         frontmatter["originator"] = `[[${inputs.originator}]]`;
@@ -100,8 +100,8 @@ tp.hooks.on_all_templates_executed(async () => {
         frontmatter["count"] = newCount;
         frontmatter["tags"] = tags;
         frontmatter["aliases"] = aliases;
-        frontmatter["related-buc"] = `[[${inputs.related_buc}]]`;
-        frontmatter["related-puc"] = `[[${inputs.related_puc}]]`;
+        frontmatter["relatedBuc"] = `[[${inputs.related_buc}]]`;
+        frontmatter["relatedPuc"] = `[[${inputs.related_puc}]]`;
     });
 });
 -%>

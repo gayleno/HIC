@@ -1,6 +1,11 @@
 ---
+fileType: Assignment Instructions
+assignmentNumber: 1
+name: Vision and Scope
+course: ITBA2001
 tags:
   - assignment-instructions
+  - ITBA2001
 ---
 ## Directions
 Discover the vision and mission of the organization, including key stakeholders. Understand how the differing needs of various stakeholders contribute to complexity in the needs of the business. Recognize what value the business is attempting to provide, what types of value it prioritizes, and who is the primary receiver of the intended value. Use this information to set the context that informs a strong and specific background statement.

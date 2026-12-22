@@ -1,5 +1,6 @@
 ---
-role-type: Meeting
+fileType: Role Instructions
+roleType: Meeting
 ---
 ## Role Tasks
 1. Creates meeting note file with meeting agenda for each team meeting, then pushes file to team's Github repository at least 24 hours before the meeting.

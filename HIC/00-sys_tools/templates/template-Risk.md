@@ -77,13 +77,13 @@ aliases.push(identifier + newCount);
 tp.hooks.on_all_templates_executed(async () => {
     const file = tp.file.find_tfile(tp.file.path(true));
     await tp.app.fileManager.processFrontMatter(file, (frontmatter) => {
-        frontmatter["file-type"] = fileType;
+        frontmatter["fileType"] = fileType;
         frontmatter["name"] = inputs.name;
         frontmatter["identifier"] = identifier;
         frontmatter["count"] = newCount;
         frontmatter["tags"] = tags;
         frontmatter["aliases"] = aliases;
-        frontmatter["related-buc"] = `[[${inputs.related_buc}]]`;
+        frontmatter["relatedBuc"] = `[[${inputs.related_buc}]]`;
     });
 });
 -%>

@@ -1,12 +1,17 @@
 ---
+fileType: Assignment Instructions
+assignmentNumber: 3
+name: Current State Business Requirements
+course: ITBA2001
 tags:
   - assignment-instructions
+  - ITBA2001
 ---
 ## Directions
 
 > [!caution] If your team mark on Assignment 2 was less than 80%, work with the client to recognize what updates need to be made before proceeding into Assignment 3.
 
-In [[Instructions - Assignment 1 - Vision and Scope|Assignment 1]] and [[Instructions - Assignment 2 - Risk and Analysis and Phase Document|Assignment 2]], you worked with an organization to create a Vision and Scope document - identifying the organization's vision and expectations for how well the project addresses stakeholder needs in alignment with that vision. You identified root causes that could lead to misalignment in operational processes - impacting the organization's ability to work toward their vision - and key project risks that may prevent the successful achievement of objectives. You described the vision of the project to create a shared understanding of the value created for the targeted stakeholders. You described key capabilities that would provide quantifiable value and set a clear scope by explicitly defining the work that will not be completed. You visualized the scope to make the work included within the boundary of the project as clear as possible. 
+In [[Assignment Instructions - 1 - Vision and Scope|Assignment 1]] and [[Assignment Instructions - 2 - Risk and Analysis and Phase Document|Assignment 2]], you worked with an organization to create a Vision and Scope document - identifying the organization's vision and expectations for how well the project addresses stakeholder needs in alignment with that vision. You identified root causes that could lead to misalignment in operational processes - impacting the organization's ability to work toward their vision - and key project risks that may prevent the successful achievement of objectives. You described the vision of the project to create a shared understanding of the value created for the targeted stakeholders. You described key capabilities that would provide quantifiable value and set a clear scope by explicitly defining the work that will not be completed. You visualized the scope to make the work included within the boundary of the project as clear as possible. 
 
 In assignments 3, 4, and 5, you will identify what is literally happening in the business, what needs to be happening in the business, how the business' systems support the needs of the business, and what is required for those systems to satisfy the needs of all interested stakeholders appropriately. This information is compiled into a Business Requirements Document.
 

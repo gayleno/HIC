@@ -1,5 +1,6 @@
 ---
-role-type: Basic
+fileType: Role Instructions
+roleType: Basic
 ---
 You attend team meetings and client interviews as scheduled. You arrive to each meeting - in person or visibly appearing on camera - no later than 5 minutes after the meeting start time. The [[Meeting Facilitator|meeting facilitator]] establishes an agenda at least 24 hours before a team meeting, so you will know how to prepare and contribute to the discussion. Attendance of team meetings is recorded by the [[Attendance Tracker|attendance tracker]], and uploaded to the team's Github repository. 
 

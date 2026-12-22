@@ -1,12 +1,17 @@
 ---
+fileType: Assignment Instructions
+assignmentNumber: 2
+name: Risk Analysis and Phase Document
+course: ITBA2001
 tags:
   - assignment-instructions
+  - ITBA2001
 ---
 ## Directions
 
 > [!caution] If your team mark on Assignment 1 was less than 80%, work with the client to recognize what updates need to be made before proceeding into Assignment 2.
 
-In [[Instructions - Assignment 1 - Vision and Scope|Assignment 1]], you worked with an organization to begin creating a Vision and Scope document - identifying the organization's vision and expectations for how well the project addresses stakeholder needs in alignment with that vision. You identified root causes that could lead to misalignment in operational processes and impact the organization's ability to work toward their vision.
+In [[Assignment Instructions - 1 - Vision and Scope|Assignment 1]], you worked with an organization to begin creating a Vision and Scope document - identifying the organization's vision and expectations for how well the project addresses stakeholder needs in alignment with that vision. You identified root causes that could lead to misalignment in operational processes and impact the organization's ability to work toward their vision.
 
 In Assignment 2, identify risks that may occur which could prevent the project from achieving the objectives that were defined. Clearly define specific risks, then analyze each risk to determine its likelihood and impact, and give a rating on a scale from 1-5. Include your analysis as justification for the ratings you determine.
 

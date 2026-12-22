@@ -1,12 +1,17 @@
 ---
+fileType: Assignment Instructions
+assignmentNumber: 4
+name: Future State Business and Product Requirements
+course: ITBA2001
 tags:
   - assignment-instructions
+  - ITBA2001
 ---
 ## Directions
 
 > [!caution] If your team mark on Assignment 3 was less than 80%, work with the client to recognize what updates need to be made before proceeding into Assignment 4.
 
-In [[Instructions - Assignment 3 - Current State Business Requirements|Assignment 3]], you transformed the Vision and Scope document into the start of a Business Requirements document - identifying key business needs and how the business responds to those needs. 
+In [[Assignment Instructions - 3 - Current State Business Requirements|Assignment 3]], you transformed the Vision and Scope document into the start of a Business Requirements document - identifying key business needs and how the business responds to those needs. 
 
 In Assignment 4, identify how a technical product may be crafted that provides value by allowing the organization to respond to business needs more effectively. Discover and document the current technical environment to understand how to facilitate change in support of stakeholder needs. Identify solution, implementation, schedule, and budget constraints within which the project must be completed, so you understand how to craft a solution that considers the necessary stakeholders but remains within the organization's capacity for change.
 

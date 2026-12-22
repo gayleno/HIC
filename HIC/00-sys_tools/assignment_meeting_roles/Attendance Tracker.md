@@ -1,5 +1,6 @@
 ---
-role-type: Meeting
+fileType: Role Instructions
+roleType: Meeting
 ---
 ## Role Tasks
 1. Adds attendance to meeting note file for each team meeting, then pushes update to team's Github repository no more than 1 hour after scheduled meeting completion.

@@ -1,5 +1,6 @@
 ---
-role-type: Basic
+fileType: Role Instructions
+roleType: Basic
 ---
 At least 1 week prior to the due date, use the [[Capturing Information|information you have captured]] through [[Eliciting Information|client elicitation]] to generate a complete first draft of the assignment. This first draft simply organizes your thoughts and captured information so you can discuss the assignment with your team more effectively. 
 

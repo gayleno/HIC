@@ -111,15 +111,15 @@ inputs.stakeholders.forEach((file) => selectedStakeLinks.push(`[[${file}]]`));
 tp.hooks.on_all_templates_executed(async () => {
     const file = tp.file.find_tfile(tp.file.path(true));
     await tp.app.fileManager.processFrontMatter(file, (frontmatter) => {
-        frontmatter["file-type"] = fileType;
+        frontmatter["fileType"] = fileType;
         frontmatter["date"] = inputs.date;
         frontmatter["description"] = inputs.description
         frontmatter["identifier"] = identifier;
         frontmatter["count"] = newCount;
         frontmatter["tags"] = tags;
         frontmatter["aliases"] = aliases;
-        frontmatter["related-buc"] = selectedBucs;
-        frontmatter["related-puc"] = selectedPucs;
+        frontmatter["relatedBuc"] = selectedBucs;
+        frontmatter["relatedPuc"] = selectedPucs;
         frontmatter["stakeholder"] = selectedStakeLinks;
     });
 });

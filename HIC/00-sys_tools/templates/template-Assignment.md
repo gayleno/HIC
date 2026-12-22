@@ -25,6 +25,20 @@ console.log(`${fileType} filenames:`, filenames);
 let names = [];
 filenames.forEach((file) => { if (file != "Untitled") {names.push(file.replace("_", " "))}});
 console.log(`${fileType} names:`, names)
+
+const assignmentInstructionFiles = app.vault.getMarkdownFiles()
+	.filter((file) => file.path.startsWith(`00-sys_tools/assignment_instructions`))
+console.log(`assignmentFiles:`, assignmentInstructionFiles)
+let assignmentCaches = [];
+assignmentInstructionFiles.forEach((file) => {assignmentCaches.push(app.metadataCache.getFileCache(file))});
+console.log(`Assignment caches:`, assignmentCaches);
+let assignmentProperties = [];
+assignmentCaches.forEach((file) => {assignmentProperties.push(file.frontmatter)});
+console.log(`Assignment properties:`, assignmentProperties);
+let assignmentNames = [];
+assignmentProperties.forEach((file) => {assignmentNames.push(file.assignmentNumber + " - " + file.name)});
+assignmentProperties.sort((a, b) => a.assignmentNumber - b.assignmentNumber);
+console.log(`Assignment names:`, assignmentNames);
 <!-- get path of intended folder for storing note -->
 
 const folder = app.vault.getFolderByPath(`${fileTypePlural}`);
@@ -35,7 +49,7 @@ console.log(`FolderPath is: ${folderPath}`);
 
 <!-- get information to generate file name and count number of files in relevant folder -->
 const inputs = await quickAddApi.requestInputs([
-	{id:`name`, label:`Assignment Name`, type:"text", placeholder:"e.g. Vision and Scope"},
+	{id:`assignment`, label:`Assignment`, type:"suggester", options: assignmentProperties, displayOptions: (file) => file.name, allowCustomInput: false},
 	{id:`facilitator_communicator`, label:`Meeting Facilitator & Development Communicator`, type:"text", placeholder:"Enter teammate name"},
 	{id:`attendance_collator`, label:`Meeting Attendance Tracker & Development Collator`, type:"text", placeholder:"Enter teammate name"},
 	{id:`action_formatter`, label:`Meeting Action Identifier & Development Formatter`, type:"text", placeholder:"Enter teammate name"},	
@@ -47,8 +61,12 @@ title: `Capture ${fileTypeWords}`,
 description: `Enter details, then view the file in the ${fileTypePluralWords} folder.`
 });
 
-filename = inputs.name
+filename = inputs.assignment.name;
+console.log(filename);
 filename = filename.replaceAll(" ","_").toString();
+console.log(filename);
+
+let assignmentNumber = inputs.assignment.assignmentNumber;
 
 let count = await tp.user.incrementCount(folderPath);
 console.log(`original count is ${count}`);
@@ -73,17 +91,21 @@ let aliases = [];
 aliases.push(inputs.name);
 aliases.push(identifier + newCount);
 
+let dateStart = inputs.date_start.replace(/[@][A-z][A-z][A-z][A-z][:]/, "");
+let dateDeadline = inputs.date_deadline.replace(/[@][A-z][A-z][A-z][A-z][:]/, "");
 <!-- update metadata properties -->
 tp.hooks.on_all_templates_executed(async () => {
     const file = tp.file.find_tfile(tp.file.path(true));
     await tp.app.fileManager.processFrontMatter(file, (frontmatter) => {
-	    frontmatter["file-type"] = fileType;
-        frontmatter["date-start"] = inputs.date_start;
-        frontmatter["date-deadline"] = inputs.date_deadline;
-        frontmatter["facilitator-communicator"] = inputs.facilitator_communicator;
-        frontmatter["attendance-collator"] = inputs.attendance_collator;
-        frontmatter["action-formatter"] = inputs.action_formatter;
-        frontmatter["scribe-researcher"] = inputs.scribe_researcher;
+	    frontmatter["fileType"] = fileType;
+	    frontmatter["assignmentNumber"] = assignmentNumber;
+	    frontmatter["name"] = inputs.assignment.name;
+        frontmatter["dateStart"] = dateStart;
+        frontmatter["dateDeadline"] = dateDeadline;
+        frontmatter["facilitatorCommunicator"] = inputs.facilitator_communicator;
+        frontmatter["attendanceCollator"] = inputs.attendance_collator;
+        frontmatter["actionFormatter"] = inputs.action_formatter;
+        frontmatter["scribeResearcher"] = inputs.scribe_researcher;
         frontmatter["identifier"] = identifier;
         frontmatter["count"] = newCount;
         frontmatter["tags"] = tags;

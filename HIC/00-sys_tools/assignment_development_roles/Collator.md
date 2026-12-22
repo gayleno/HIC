@@ -1,5 +1,6 @@
 ---
-role-type: Development
+fileType: Role Instructions
+roleType: Development
 ---
 ## Role Tasks
 1. Creates assignment document file with appropriate skeleton structure for each rubric item, then pushes file to team's Github repository main branch no later than 11:59pm, seven days before the assignment due date (the Friday before).

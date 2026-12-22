@@ -1,5 +1,6 @@
 ---
-role-type: Development
+fileType: Role Instructions
+roleType: Development
 ---
 ## Role Tasks
 1. Leads discussion of gathered ideas at first meeting after assignment document file is created.

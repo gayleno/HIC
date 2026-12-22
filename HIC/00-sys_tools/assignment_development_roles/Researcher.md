@@ -1,5 +1,6 @@
 ---
-role-type: Development
+fileType: Role Instructions
+roleType: Development
 ---
 ## Role Tasks
 1. Leads discussion of team needs at each team meeting, to identify supporting documentation required by teammates.

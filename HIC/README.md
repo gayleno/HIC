@@ -1,3 +1,6 @@
+---
+fileType: README
+---
 # Warning
 > [!error] ☠️ Use vault at own risk! 
 > This is a volunteer-developed tool - if something breaks, you have two options:

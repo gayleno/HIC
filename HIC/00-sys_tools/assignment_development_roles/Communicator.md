@@ -1,5 +1,6 @@
 ---
-role-type: Development
+fileType: Role Instructions
+roleType: Development
 ---
 ## Role Tasks
 1. Asks questions on behalf of the team during client meetings, using the most recently updated question list.
