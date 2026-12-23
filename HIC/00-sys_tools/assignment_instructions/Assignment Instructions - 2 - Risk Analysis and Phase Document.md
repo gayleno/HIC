@@ -4,8 +4,11 @@ assignmentNumber: 2
 name: Risk Analysis and Phase Document
 course: ITBA2001
 tags:
-  - assignment-instructions
+  - assignment_instructions
   - ITBA2001
+  - assignment_2
+aliases:
+  - Risk Analysis and Phase Instructions
 ---
 ## Directions
 

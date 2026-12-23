@@ -39,21 +39,23 @@ let beventBasenames = [];
 beventFiles.forEach((file) => {beventBasenames.push(file.basename)});
 console.log(`Bevent basenames:`, beventBasenames)
 
-const pucFiles = app.vault.getMarkdownFiles()
-	.filter((file) => file.path.startsWith(`Product_Use_Cases`))
-console.log(`pucFiles:`, pucFiles)
-let pucBasenames = [];
-pucFiles.forEach((file) => {pucBasenames.push(file.basename)});
-console.log(`PUC basenames:`, pucBasenames)
+const stakeholderFiles = app.vault.getMarkdownFiles()
+	.filter((file) => file.path.startsWith("Stakeholders"))
+console.log(stakeholderFiles)
+let stakeholderBasenames = [];
+stakeholderFiles.forEach((file) => {stakeholderBasenames.push(file.basename)});
+console.log("Stakeholder basenames", stakeholderBasenames)
 
 <!-- get information to generate file name and count number of files in relevant folder -->
 const inputs = await quickAddApi.requestInputs([
-	{id:`actor`, label:`Actor`, type:"text", placeholder:"e.g. Cashier"},
 	{id:`verb`, label:`Single Verb`, type:"text", placeholder:"e.g. Receiving"},
 	{id:`noun`, label:`Noun or Adjective Noun`, type:"text", placeholder:"e.g. Orders or Verified Orders"},
-	{id:`description`, label:`Description`, type:"textarea", placeholder:`Describe the ${fileTypeWords} specifically, but concisely.` },
 	{id:`related_bevent`, label:`Related Business Event`, type:"suggester", options: beventBasenames, allowCustomInput: false},
-	{id:`related_puc`, label:`Related Product Use Case`, type:"suggester", options: pucBasenames, suggesterConfig: {allowCustomInput: false, multiSelect: true, returnArray: true}}
+	{id:`description`, label:`Description`, type:"textarea", placeholder:`Describe the ${fileTypeWords} specifically, but concisely.` },
+	{id:`trigger`, label:`Trigger`, type:"text", placeholder:`The data or request for service that arrives from an external source and triggers a response from the work The trigger may be the arrival of data from an adjacent system, or the arrival of the temporal condition that causes the use case to activate` },
+	{id:`preconditions`, label:`Preconditions`, type:"textarea", placeholder:`Any conditions that must exist before the use case is valid` },
+	{id:`interested_stakeholders`, label:`Interested Stakeholders`, type:"suggester", options: stakeholderBasenames, suggesterConfig: {allowCustomInput: false, multiSelect: true, returnArray: true}},
+	{id:`active_stakeholders`, label:`Active Stakeholders`, type:"suggester", options: stakeholderBasenames, suggesterConfig: {allowCustomInput: false, multiSelect: true, returnArray: true}}
 ],{
 title: `Capture ${fileTypeWords}`,
 description: `Enter details, then view the file in the ${fileTypePluralWords} folder.`
@@ -91,15 +93,18 @@ tp.hooks.on_all_templates_executed(async () => {
     const file = tp.file.find_tfile(tp.file.path(true));
     await tp.app.fileManager.processFrontMatter(file, (frontmatter) => {
  	   frontmatter["fileType"] = fileType;
- 	   frontmatter["name"] = inputs.verb + " " + inputs.noun;
- 	   frontmatter["actor"] = inputs.actor;
- 	   frontmatter["description"] = inputs.description;
-        frontmatter["identifier"] = identifier;
+ 	   frontmatter["identifier"] = identifier;
         frontmatter["count"] = newCount;
+ 	   frontmatter["name"] = inputs.verb + " " + inputs.noun;
+ 	   frontmatter["relatedBevent"] = `[[${inputs.related_bevent}]]`;
+ 	   frontmatter["description"] = inputs.description;
+ 	   frontmatter["trigger"] = inputs.trigger;
+ 	   frontmatter["preconditions"] = inputs.preconditions;
+ 	   frontmatter["interestedStakeholders"] = inputs.interested_stakeholders;
+ 	   frontmatter["activeStakeholders"] = inputs.active_stakeholders;
         frontmatter["tags"] = tags;
         frontmatter["aliases"] = aliases;
-        frontmatter["relatedBevent"] = `[[${inputs.related_bevent}]]`;
-        frontmatter["relatedPuc"] = `[[${inputs.related_puc}]]`;
+
     });
 });
 -%>

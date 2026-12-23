@@ -51,8 +51,8 @@ console.log("Stakeholder basenames", stakeholderBasenames)
 const inputs = await quickAddApi.requestInputs([
 	{id:`name`, label:`Name`, type:"suggester", options: names, placeholder:"e.g. Validate Age"},	
 	{id:`description`, label:`Description`, type:"textarea", placeholder:`Describe the ${fileTypeWords} using the SMART framework, considering that measurability is handled below.` },
-	{id:`measure`, label:`Measure`, type:"textarea", placeholder:"Describe exactly what must be quantified, in order to determine whether the objective has successfully been met."},
-	{id:`target`, label:`Measure`, type:"textarea", placeholder:"Describe exactly the threshold where the measurement would flip from FAILED to PASSED."},
+	{id:`measure`, label:`Measurement method`, type:"textarea", placeholder:"Describe exactly what must be quantified, in order to determine whether the objective has successfully been met."},
+	{id:`target`, label:`Target`, type:"textarea", placeholder:"Describe exactly the threshold where the measurement would flip from FAILED to PASSED."},
 	{id:`originator`, label:`Originator`, type:"suggester", options: stakeholderBasenames, allowCustomInput: false},
 	{id:`related_buc`, label:`Related Business Use Case`, type:"suggester", options: bucBasenames, suggesterConfig: {multiSelect: true, returnArray: true}, allowCustomInput: false}
 ],{

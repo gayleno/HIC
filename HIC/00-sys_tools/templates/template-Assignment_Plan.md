@@ -1,7 +1,7 @@
 <%*
 <!-- modify these two fields as required -->
-const fileType = "Assignment";
-const identifier = "ASN"
+const fileType = "Assignment_Plan";
+const identifier = "ASP"
 
 const quickAddApi = app.plugins.plugins.quickadd.api;
 
@@ -86,6 +86,7 @@ newCount++
 } while (countCheck != "PASS")
 let tags = [];
 tags.push(fileType.toLowerCase())
+tags.push(`assignment_${newCount}`);
 
 let aliases = [];
 aliases.push(inputs.name);
@@ -100,6 +101,8 @@ tp.hooks.on_all_templates_executed(async () => {
 	    frontmatter["fileType"] = fileType;
 	    frontmatter["assignmentNumber"] = assignmentNumber;
 	    frontmatter["name"] = inputs.assignment.name;
+	    frontmatter["relatedInstructions"] = `[[${inputs.assignment.fileType} - ${inputs.assignment.assignmentNumber} - ${inputs.assignment.name}]]`;
+	    frontmatter["relatedDeliverable"] = `[[Assignment_Deliverables/${inputs.assignment.fileType} - ${inputs.assignment.assignmentNumber} - ${inputs.assignment.name}]]`;
         frontmatter["dateStart"] = dateStart;
         frontmatter["dateDeadline"] = dateDeadline;
         frontmatter["facilitatorCommunicator"] = inputs.facilitator_communicator;
@@ -113,3 +116,10 @@ tp.hooks.on_all_templates_executed(async () => {
     });
 });
 -%>
+
+## Action Items
+*Use this area as a centralized task tracker, so everyone on the team is on the same page in the work*
+
+
+## Meeting Note Links
+*Include links to all Meetings notes involving the project*

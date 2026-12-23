@@ -34,34 +34,19 @@ console.log(`Folder is: ${folder}`)
 const folderPath = folder.path;
 console.log(`FolderPath is: ${folderPath}`);
 
-const bucFiles = app.vault.getMarkdownFiles()
-	.filter((file) => file.path.startsWith(`Business_Use_Cases`))
-console.log(`bucFiles:`, bucFiles)
-let bucBasenames = [];
-bucFiles.forEach((file) => {bucBasenames.push(file.basename)});
-console.log(`BUC basenames:`, bucBasenames)
 
-const pucFiles = app.vault.getMarkdownFiles()
-	.filter((file) => file.path.startsWith(`Product_Use_Cases`))
-console.log(`pucFiles:`, pucFiles)
-let pucBasenames = [];
-pucFiles.forEach((file) => {pucBasenames.push(file.basename)});
-console.log(`PUC basenames:`, pucBasenames)
-
-const stakeholderFiles = app.vault.getMarkdownFiles()
-	.filter((file) => file.path.startsWith("Stakeholders"))
-console.log(stakeholderFiles)
-let stakeholderBasenames = [];
-stakeholderFiles.forEach((file) => {stakeholderBasenames.push(file.basename)});
-console.log("Stakeholder basenames", stakeholderBasenames)
+const teamMemberFiles = app.vault.getMarkdownFiles()
+	.filter((file) => file.path.startsWith("Team_Members"))
+console.log(teamMemberFiles)
+let teamMemberBasenames = [];
+teamMemberFiles.forEach((file) => {teamMemberBasenames.push(file.basename)});
+console.log("Team Member basenames", teamMemberBasenames)
 
 <!-- get information to generate file name and count number of files in relevant folder -->
 const inputs = await quickAddApi.requestInputs([
 	{id:`date`, label:`Date`, type:"date", defaultValue: "today", dateFormat: "YYYY-MM-DD"},
 	{id:`description`, label:`Description`, type:"textarea", placeholder:`Describe the ${fileTypeWords} specifically, but concisely.` },
-	{id:`stakeholders`, label:`Stakeholders in attendance`, type:"suggester", options: stakeholderBasenames, suggesterConfig: {allowCustomInput: false, multiSelect: true, returnArray: true}},
-	{id:`related_buc`, label:`Related Business Use Case`, type:"suggester", options: bucBasenames, suggesterConfig: {allowCustomInput: false, multiSelect: true, returnArray: true}},
-	{id:`related_puc`, label:`Related Product Use Case`, type:"suggester", options: pucBasenames, suggesterConfig: {allowCustomInput: false, multiSelect: true, returnArray: true}}
+	{id:`team_members`, label:`teamMembers in attendance`, type:"suggester", options:teamMemberBasenames, suggesterConfig: {allowCustomInput: false, multiSelect: true, returnArray: true}},
 ],{
 title: `Capture ${fileTypeWords}`,
 description: `Enter details, then view the file in the ${fileTypePluralWords} folder.`
@@ -97,15 +82,10 @@ let aliases = [];
 aliases.push(inputs.name);
 aliases.push(identifier + newCount);
 
-let selectedBucs = [];
-inputs.related_buc.forEach((file) => selectedBucs.push(`[[${file}]]`));
-
-let selectedPucs = [];
-inputs.related_puc.forEach((file) => selectedPucs.push(`[[${file}]]`));
 
 
-let selectedStakeLinks = [];
-inputs.stakeholders.forEach((file) => selectedStakeLinks.push(`[[${file}]]`));
+let selectedTeamMemberLinks = [];
+inputs.team_members.forEach((file) => selectedTeamMemberLinks.push(`[[${file}]]`));
 
 <!-- update metadata properties -->
 tp.hooks.on_all_templates_executed(async () => {
@@ -113,14 +93,12 @@ tp.hooks.on_all_templates_executed(async () => {
     await tp.app.fileManager.processFrontMatter(file, (frontmatter) => {
         frontmatter["fileType"] = fileType;
         frontmatter["date"] = inputs.date;
-        frontmatter["description"] = inputs.description
+        frontmatter["description"] = inputs.description;
         frontmatter["identifier"] = identifier;
         frontmatter["count"] = newCount;
         frontmatter["tags"] = tags;
         frontmatter["aliases"] = aliases;
-        frontmatter["relatedBuc"] = selectedBucs;
-        frontmatter["relatedPuc"] = selectedPucs;
-        frontmatter["stakeholder"] = selectedStakeLinks;
+        frontmatter["attendees"] = selectedTeamMemberLinks;
     });
 });
 -%>

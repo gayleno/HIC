@@ -13,12 +13,56 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Team_Role_Schedules/TRS1-Team_Role_Schedule.md",
+                "file": "00-sys_tools/templates/template-Peer_Evaluation.md",
                 "mode": "source",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "TRS1-Team_Role_Schedule"
+              "title": "template-Peer_Evaluation"
+            }
+          },
+          {
+            "id": "f52e05a03fb02b94",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "00-sys_tools/templates/template-Peer_Evaluation.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "template-Peer_Evaluation"
+            }
+          }
+        ],
+        "currentTab": 1
+      },
+      {
+        "id": "47f26b041e6a6029",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "253129b0aca97dd0",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "00-sys_tools/assignment_instructions/Assignment Instructions - 3 - Current State Business Requirements.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "Assignment Instructions - 3 - Current State Business Requirements"
             }
           }
         ]
@@ -83,7 +127,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 575.5
   },
   "right": {
     "id": "3c16640b6733d806",
@@ -187,44 +231,44 @@
       "k-plex:Open K-Plex canvas": false
     }
   },
-  "active": "f286c624b9872b76",
+  "active": "f52e05a03fb02b94",
   "lastOpenFiles": [
-    "00-sys_tools/templates/template-Team_Role_Schedule.md",
-    "Team_Role_Schedules/TRS1-Team_Role_Schedule.md",
-    "Team_Role_Schedules/TRS1-Team_Role_Schedule.md",
-    "00-sys_tools/assignment_meeting_roles/Attendance Tracker.md",
-    "00-sys_tools/assignment_development_roles/Communicator.md",
-    "00-sys_tools/assignment_meeting_roles/Meeting Facilitator.md",
-    "Assignments/ASN3-Current_State_Business_Requirements.md",
-    "Assignments/ASN1-Vision_and_Scope.md",
-    "Assignments/ASN2-Risk_Analysis_and_Phase_Document.md",
-    "00-sys_tools/templates/template-Product_Use_Case.md",
-    "00-sys_tools/templates/template-Stakeholder.md",
-    "00-sys_tools/templates/template-Team_Member_Eval.md",
-    "Team_Member_Evaluations/Untitled.md",
-    "00-sys_tools/templates/template-Assignment.md",
-    "Assignments/ASN2-Vision_and_Scope.md",
-    "Assignments/ASN1-Current_State_Business_Requirements.md",
-    "Assignments/ASN3-Functional_and_Nonfunctional_Requirements.md",
-    "Assignment_Role_Schedules/Untitled.md",
-    "Team_Role_Schedules",
-    "Untitled.md",
-    "00-sys_tools/templates/template-Glossary_Record.md",
+    "Business_Events/EVT3-Customer_Orders_Pizza.md",
+    "00-sys_tools/templates/template-Peer_Evaluation.md",
+    "Glossary_Records/GLS3-Capital.md",
+    "Objectives/OBJ1-Fix_time.md",
+    "Peer_Evaluations/PRE11-ASP2-TEM1-Gaylen_Sturko.md",
+    "Peer_Evaluations/Untitled.md",
+    "Peer_Evaluations/Untitled 2.md",
+    "Peer_Evaluations/PRE1-ASP1-TEM1-Gaylen_Sturko.md",
+    "Peer_Evaluations/PRE10-ASP2-TEM1-Gaylen_Sturko.md",
+    "Peer_Evaluations/PRE9-ASP2-TEM1-Gaylen_Sturko.md",
+    "Peer_Evaluations/PRE8-ASP2-TEM1-Gaylen_Sturko.md",
+    "Peer_Evaluations/PRE7-ASP2-TEM1-Gaylen_Sturko.md",
+    "Peer_Evaluations/PRE6-ASP2-TEM1-Gaylen_Sturko.md",
+    "Peer_Evaluations/Untitled 1.md",
+    "Peer_Evaluations/PRE5-ASP2-TEM1-Gaylen_Sturko.md",
+    "Peer_Evaluations/PRE4-ASP2-TEM1-Gaylen_Sturko.md",
+    "Peer_Evaluations/PRE3-ASP2-TEM1-Gaylen_Sturko.md",
+    "Peer_Evaluations/PRE2-ASP1-TEM1-Gaylen_Sturko.md",
     "00-sys_tools/templates/template-Meeting.md",
-    "00-sys_tools/templates/template-Constraint.md",
-    "00-sys_tools/templates/template-Business_Event.md",
-    "00-sys_tools/assignment_instructions/Assignment Instructions - 1 - Vision and Scope.md",
-    "Assignments/ASN1-1_-_Vision_and_Scope.md",
-    "00-sys_tools/assignment_instructions/Assignment Instructions - 5 - Functional and Nonfunctional Requirements.md",
+    "Meetings/MTG1-2026_12_22.md",
+    "Team_Members/TEM1-Gaylen_Sturko.md",
+    "00-sys_tools/templates/template-Team_Member.md",
+    "00-sys_tools/templates/template-Stakeholder.md",
+    "00-sys_tools/templates/template-Risk.md",
+    "Peer_Evaluations/Peer_Evaluations.base",
+    "Team_Members",
+    "00-sys_tools/templates/template-Team_Role_Schedule.md",
+    "00-sys_tools/templates/template-Business_Use_Case.md",
+    "Assignment_Deliverables",
+    "Team_Role_Schedules",
     "00-sys_tools/assignment_instructions",
     "00-sys_tools/assignment_meeting_roles/assignment_meeting_roles.base",
     "00-sys_tools/assignment_development_roles/assignment_development_roles.base",
     "00-sys_tools/assignment_basic_roles/assignment_basic_roles.base",
     "00-sys_tools/assignment_development_roles",
     "00-sys_tools/assignment_basic_roles",
-    "Stakeholders/Stakeholders.base",
-    "00-sys_tools/assignment_meeting_roles",
-    "Product_Use_Cases/Product_Use_Cases.base",
     "00-sys_tools/attachments/screenshot-Templater_Settings-Folder_templates.png",
     "00-sys_tools/attachments/screenshot-Templater_Settings-Folder_templates.png"
   ]

@@ -43,6 +43,10 @@ console.log(`BUC basenames:`, bucBasenames)
 const inputs = await quickAddApi.requestInputs([
 	{id:`name`, label:`Name`, type:"suggester", options: names, placeholder:"e.g. Validate Age"},
 	{id:`description`, label:`Description`, type:"textarea", placeholder:`Describe the ${fileTypeWords} specifically, but concisely.` },
+	{id:`probability`, label:`Probability`, type:"slider", defaultValue: "3", sliderConfig: {min: 1, max: 5, step: 1} },
+	{id:`impact`, label:`Impact`, type:"slider", defaultValue: "3", sliderConfig: {min: 1, max: 5, step: 1} },
+	{id:`mitigation`, label:`Mitigation`, type:"textarea", placeholder:`Describe specific actions which decrease the impact of the risk or allow it to be avoided entirely.` },
+	{id:`contingency`, label:`Contingency`, type:"textarea", placeholder:`Describe a sequence of specific actions that must happen in response to a risk materializing.` },
 	{id:`related_buc`, label:`Related Business Use Case`, type:"suggester", options: bucBasenames, allowCustomInput: false}
 ],{
 title: `Capture ${fileTypeWords}`,
@@ -79,6 +83,11 @@ tp.hooks.on_all_templates_executed(async () => {
     await tp.app.fileManager.processFrontMatter(file, (frontmatter) => {
         frontmatter["fileType"] = fileType;
         frontmatter["name"] = inputs.name;
+        frontmatter["description"] = inputs.description;
+        frontmatter["probability"] = inputs.probability;
+        frontmatter["impact"] = inputs.impact;
+        frontmatter["mitigation"] = inputs.mitigation;
+        frontmatter["contingency"] = inputs.contingency;
         frontmatter["identifier"] = identifier;
         frontmatter["count"] = newCount;
         frontmatter["tags"] = tags;

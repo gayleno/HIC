@@ -4,8 +4,11 @@ assignmentNumber: 4
 name: Future State Business and Product Requirements
 course: ITBA2001
 tags:
-  - assignment-instructions
+  - assignment_instructions
   - ITBA2001
+  - assignment_4
+aliases:
+  - Future State Business and Product Requirements Instructions
 ---
 ## Directions
 

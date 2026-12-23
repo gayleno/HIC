@@ -45,6 +45,8 @@ const inputs = await quickAddApi.requestInputs([
 	{id:`actor`, label:`Actor`, type:"text", placeholder:"e.g. Customer"},
 	{id:`verb`, label:`Single Verb`, type:"text", placeholder:"e.g. Orders"},
 	{id:`noun`, label:`Noun or Adjective Noun`, type:"text", placeholder:"e.g. Pizza or Multiple Pizzas"},
+	{id:`inputs`, label:`Inputs`, type:"text", placeholder:"e.g. Pizza Details"},
+	{id:`outputs`, label:`Outputs`, type:"text", placeholder:"e.g. Order Confirmation"},
 	{id:`related_buc`, label:`Related Business Use Case`, type:"suggester", options: bucBasenames, allowCustomInput: false}
 ],{
 title: `Capture ${fileTypeWords}`,
@@ -89,6 +91,8 @@ tp.hooks.on_all_templates_executed(async () => {
         frontmatter["actor"] = inputs.actor;
         frontmatter["verb"] = inputs.verb;
         frontmatter["noun"] = inputs.noun;
+        frontmatter["inputs"] = inputs.inputs;
+        frontmatter["outputs"] = inputs.outputs;
         frontmatter["identifier"] = identifier;
         frontmatter["count"] = newCount;
         frontmatter["tags"] = tags;

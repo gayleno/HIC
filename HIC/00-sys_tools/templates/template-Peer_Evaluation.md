@@ -1,7 +1,7 @@
 <%*
 <!-- modify these two fields as required -->
-const fileType = "Team_Member_Evaluation";
-const identifier = "TME"
+const fileType = "Peer_Evaluation";
+const identifier = "PRE"
 
 const quickAddApi = app.plugins.plugins.quickadd.api;
 
@@ -33,7 +33,7 @@ const folderPath = folder.path;
 console.log(`FolderPath is: ${folderPath}`);
 
 const assignmentFiles = app.vault.getMarkdownFiles()
-	.filter((file) => file.path.startsWith(`Assignment`))
+	.filter((file) => file.path.startsWith(`Assignment_Plans`))
 console.log(`assignmentFiles:`, assignmentFiles)
 let assignmentBasenames = [];
 assignmentFiles.forEach((file) => {assignmentBasenames.push(file.basename)});
@@ -41,10 +41,16 @@ console.log(`Assignment basenames:`, assignmentBasenames)
 
 let peerEvalModifier = 1;
 
+const teamMemberFiles = app.vault.getMarkdownFiles()
+	.filter((file) => file.path.startsWith("Team_Members"))
+console.log(teamMemberFiles)
+let teamMemberBasenames = [];
+teamMemberFiles.forEach((file) => {teamMemberBasenames.push(file.basename)});
+console.log("teamMember basenames", teamMemberBasenames)
 
 <!-- get information to generate file name and count number of files in relevant folder -->
 const inputs = await quickAddApi.requestInputs([
-	{id:`name`, label:`Name`, type:"text", placeholder:"Enter team member name"},
+	{id:`team_member`, label:`Team Member Evaluated`, type:"suggester", options: teamMemberBasenames, allowCustomInput: false},
 	{id:`assignment`, label:`Assignment`, type:"suggester", options: assignmentBasenames, allowCustomInput: false},
 	{id:`completed_draft`, label:`Pushed initial draft to repository at least 7 days before assignment deadline`, type:"dropdown", options: [`True`, `False`], defaultValue: "True"},
 	{id:`meetings_late`, label:`Number of meetings arrived 5 to 15 minutes late:`, type: "number", defaultValue: 0},
@@ -55,7 +61,9 @@ const inputs = await quickAddApi.requestInputs([
 title: `Capture ${fileTypeWords}`,
 description: `Enter details, then view the file in the ${fileTypePluralWords} folder.`
 });
-filename = inputs.name.replaceAll(" ","_").toString();
+filename = inputs.team_member.replaceAll(" ","_").toString();
+
+let selectedTeamMemberLink = `[[${inputs.team_member}]]`;
 
 let draftModifier;
 if (inputs.completed_draft == "False") {
@@ -69,28 +77,32 @@ if (inputs.meetings_late > 0) {
 	lateMeetingModifier = 0.05 * inputs.meetings_late;
 	console.log(`Late meetings modifier is ${lateMeetingModifier}`);
 	peerEvalModifier = peerEvalModifier - lateMeetingModifier;
-}
+	tR += `${inputs.meetings_late} late meetings reported, leading to a deduction of ${lateMeetingModifier}\n`;
+} else (tR += `No late meetings reported\n`);
 
 let absentMeetingModifier;
 if (inputs.meetings_absent > 0) {
 	absentMeetingModifier = 0.10 * inputs.meetings_absent;
 	console.log(`Absent meetings modifier is ${absentMeetingModifier}`);
 	peerEvalModifier = peerEvalModifier - absentMeetingModifier;
-}
+	tR += `${inputs.meetings_absent} absent meetings reported, leading to a deduction of ${absentMeetingModifier}\n`;
+} else (tR += `No absent meetings reported\n`);
 
 let meetingRoleInfractionsModifier;
 if (inputs.meeting_role_infractions > 0) {
 	meetingRoleInfractionsModifier = 0.05 * inputs.meetings_role_infractions;
 	console.log(`Late meetings modifier is ${meetingRoleInfractionsModifier}`);
 	peerEvalModifier = peerEvalModifier - meetingRoleInfractionsModifier;
-}
+	tR += `${inputs.meeting_role_infractions} meeting role infractions reported, leading to a deduction of ${meetingRoleInfractionsModifier}\n`;
+} else (tR += `No meeting role infractions reported\n`);
 
 let devRoleInfractionsModifier;
 if (inputs.dev_role_infractions > 0) {
 	devRoleInfractionsModifier = 0.05 * inputs.dev_role_infractions;
 	console.log(`Late meetings modifier is ${devRoleInfractionsModifier}`);
 	peerEvalModifier = peerEvalModifier - devRoleInfractionsModifier;
-}
+	tR += `${inputs.dev_role_infractions} development role infractions reported, leading to a deduction of ${devRoleInfractionsModifier}\n`;
+} else (tR += `No development role infractions reported\n`);
 
 let assignmentID = inputs.assignment.split("-", 1)
 
@@ -114,7 +126,6 @@ let tags = [];
 tags.push(fileType.toLowerCase())
 
 let aliases = [];
-aliases.push(inputs.name);
 aliases.push(identifier + newCount);
 
 <!-- update metadata properties -->
@@ -122,7 +133,7 @@ tp.hooks.on_all_templates_executed(async () => {
     const file = tp.file.find_tfile(tp.file.path(true));
     await tp.app.fileManager.processFrontMatter(file, (frontmatter) => {
 	    frontmatter["fileType"] = fileType;
-        frontmatter["name"] = inputs.name;
+        frontmatter["teamMember"] = selectedTeamMemberLink;
         frontmatter["assignment"] = `[[${inputs.assignment}]]`;
         frontmatter["peerEvaluationModifier"] = peerEvalModifier;
         frontmatter["draftModifier"] = draftModifier;

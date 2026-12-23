@@ -11,8 +11,8 @@
   "user_scripts_folder": "00-sys_tools/scripts",
   "folder_templates": [
     {
-      "folder": "Assignments",
-      "template": "00-sys_tools/templates/template-Assignment.md"
+      "folder": "Assignment_Plans",
+      "template": "00-sys_tools/templates/template-Assignment_Plan.md"
     },
     {
       "folder": "Business_Events",
@@ -63,6 +63,10 @@
       "template": "00-sys_tools/templates/template-Objective.md"
     },
     {
+      "folder": "Peer_Evaluations",
+      "template": "00-sys_tools/templates/template-Peer_Evaluation.md"
+    },
+    {
       "folder": "Product_Use_Cases",
       "template": "00-sys_tools/templates/template-Product_Use_Case.md"
     },
@@ -75,8 +79,12 @@
       "template": "00-sys_tools/templates/template-Stakeholder.md"
     },
     {
-      "folder": "Team_Member_Evaluations",
-      "template": "00-sys_tools/templates/template-Team_Member_Eval.md"
+      "folder": "Team_Members",
+      "template": "00-sys_tools/templates/template-Team_Member.md"
+    },
+    {
+      "folder": "Team_Role_Schedules",
+      "template": "00-sys_tools/templates/template-Team_Role_Schedule.md"
     }
   ],
   "file_templates": [],

@@ -27,7 +27,7 @@ filenames.forEach((file) => { if (file != "Untitled") {names.push(file.replace("
 console.log(`${fileType} names:`, names)
 
 const assignmentFiles = app.vault.getMarkdownFiles()
-	.filter((file) => file.path.startsWith(`Assignments`))
+	.filter((file) => file.path.startsWith(`Assignment_Plans`))
 console.log(`assignmentFiles:`, assignmentFiles)
 let assignmentCaches = [];
 assignmentFiles.forEach((file) => {assignmentCaches.push(app.metadataCache.getFileCache(file))});
@@ -36,20 +36,18 @@ let assignmentProperties = [];
 assignmentCaches.forEach((file) => {assignmentProperties.push(file.frontmatter)});
 assignmentProperties.sort((a, b) => a.assignmentNumber - b.assignmentNumber)
 console.log(`Assignment properties:`, assignmentProperties);
-assignmentProperties.forEach((file) => {tR += `## [[Assignment ${file.assignmentNumber}]]
+assignmentProperties.forEach((file) => {tR += `## [[${file.identifier}${file.count}-${file.name.replaceAll(" ","_")}]]
+### [[ASSIGNMENT_README#Meeting Role Requirements|Meeting Roles]]
 **[[Meeting Facilitator]]:** ${file.facilitatorCommunicator}
-**[[Communicator]]:** ${file.facilitatorCommunicator}\n
 **[[Attendance Tracker]]:** ${file.attendanceCollator}
-**[[Collator]]:** ${file.attendanceCollator}\n
 **[[Action Identifier]]:** ${file.actionFormatter}
-**[[Formatter]]:** ${file.actionFormatter}\n
 **[[Meeting Scribe]]:** ${file.scribeResearcher}
-**[[Researcher]]:** ${file.scribeResearcher}\n`});
 
-
-
-
-
+### [[ASSIGNMENT_README#Development Role Requirements|Development Roles]]
+**[[Communicator]]:** ${file.facilitatorCommunicator}
+**[[Collator]]:** ${file.attendanceCollator}
+**[[Formatter]]:** ${file.actionFormatter}
+**[[Researcher]]:** ${file.scribeResearcher}`});
 
 <!-- get path of intended folder for storing note -->
 

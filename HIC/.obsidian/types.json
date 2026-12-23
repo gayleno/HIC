@@ -11,6 +11,8 @@
     "identifier_number": "number",
     "identifier-number": "number",
     "count": "number",
-    "assignment-number": "number"
+    "assignment-number": "number",
+    "dateDeadline": "date",
+    "teamMembers": "multitext"
   }
 }
