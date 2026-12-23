@@ -4,7 +4,7 @@ tags:
   - assignment_2
 fileType: Assignment_Deliverable
 assignmentNumber: 2
-name:  Risk Analysis and Phase Document
+name: Risk Analysis and Phase Document
 identifier: ADV
 count: 2
 dateDeadline:

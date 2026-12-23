@@ -40,33 +40,10 @@ assignmentProperties.forEach((file) => {assignmentNames.push(file.assignmentNumb
 assignmentProperties.sort((a, b) => a.assignmentNumber - b.assignmentNumber);
 console.log(`Assignment names:`, assignmentNames);
 <!-- get path of intended folder for storing note -->
-
 const folder = app.vault.getFolderByPath(`${fileTypePlural}`);
 console.log(`Folder is: ${folder}`)
 const folderPath = folder.path;
 console.log(`FolderPath is: ${folderPath}`);
-
-
-<!-- get information to generate file name and count number of files in relevant folder -->
-const inputs = await quickAddApi.requestInputs([
-	{id:`assignment`, label:`Assignment`, type:"suggester", options: assignmentProperties, displayOptions: (file) => file.name, allowCustomInput: false},
-	{id:`facilitator_communicator`, label:`Meeting Facilitator & Development Communicator`, type:"text", placeholder:"Enter teammate name"},
-	{id:`attendance_collator`, label:`Meeting Attendance Tracker & Development Collator`, type:"text", placeholder:"Enter teammate name"},
-	{id:`action_formatter`, label:`Meeting Action Identifier & Development Formatter`, type:"text", placeholder:"Enter teammate name"},	
-	{id:`scribe_researcher`, label:`Meeting Scribe & Development Researcher`, type:"text", placeholder:"IF TEAM OF 4: Enter teammate name"},
-	{id:`date_start`, label:`Assignment Release Date`, type:"date"},
-	{id:`date_deadline`, label:`Assignment Due Date`, type:"date"}
-],{
-title: `Capture ${fileTypeWords}`,
-description: `Enter details, then view the file in the ${fileTypePluralWords} folder.`
-});
-
-filename = inputs.assignment.name;
-console.log(filename);
-filename = filename.replaceAll(" ","_").toString();
-console.log(filename);
-
-let assignmentNumber = inputs.assignment.assignmentNumber;
 
 let count = await tp.user.incrementCount(folderPath);
 console.log(`original count is ${count}`);
@@ -74,6 +51,12 @@ let newCount = count + 1;
 let countCheck = "FAIL";
 if (newCount == 0) {newCount++};
 
+filename = assignmentProperties[count].name;
+console.log(filename);
+filename = filename.replaceAll(" ","_").toString();
+console.log(filename);
+
+let assignmentNumber = assignmentProperties[count].assignmentNumber;
 <!-- attempt to rename/relocate file to appropriate folder and account for potential file deletions or missing files - CURRENT ISSUE: if most recent file is deleted, no way to know -->
 do {
 try {
@@ -84,12 +67,58 @@ countCheck = "PASS"
 newCount++
 }
 } while (countCheck != "PASS")
+
+const teamMemberFiles = app.vault.getMarkdownFiles()
+	.filter((file) => file.path.startsWith("Team_Members"))
+console.log(teamMemberFiles)
+let teamMemberBasenames = [];
+teamMemberFiles.forEach((file) => {teamMemberBasenames.push(file.basename)});
+console.log("Team Member basenames", teamMemberBasenames)
+
+const teamSize = await quickAddApi.yesNoPrompt(
+	"Does your team have exactly 3 members?",
+	"Confirm your team has exactly 3 members."
+)
+console.log("3 member team:", teamSize);
+
+let inputs = [];
+if (teamSize == true) {
+console.log("team size is true")
+<!-- get information to generate file name and count number of files in relevant folder -->
+inputs = await quickAddApi.requestInputs([
+	{id:`facilitator_communicator`, label:`Meeting Facilitator & Development Communicator`, type:"suggester", options:teamMemberBasenames, allowCustomInput: false},
+	{id:`attendance_collator`, label:`Meeting Attendance Tracker & Development Collator`, type:"suggester", options:teamMemberBasenames, allowCustomInput: false},
+	{id:`action_formatter`, label:`Meeting Action Identifier & Development Formatter`, type:"suggester", options:teamMemberBasenames, allowCustomInput: false},	
+	{id:`date_start`, label:`Assignment Release Date`, type:"date"},
+	{id:`date_deadline`, label:`Assignment Due Date`, type:"date"}
+],{
+title: `Capture ${fileTypeWords} for ${assignmentProperties[count].name}`,
+description: `Enter details, then view the file in the ${fileTypePluralWords} folder.`
+});
+} else {
+console.log("team size is else")
+inputs = await quickAddApi.requestInputs([
+	{id:`assignment`, label:`Assignment`, type:"suggester", options: assignmentProperties, displayOptions: (file) => file.name, allowCustomInput: false},
+	{id:`facilitator_communicator`, label:`Meeting Facilitator &\nDevelopment Communicator`, type:"suggester", options:teamMemberBasenames, allowCustomInput: false},
+	{id:`attendance_collator`, label:`Meeting Attendance Tracker & Development Collator`, type:"suggester", options:teamMemberBasenames, allowCustomInput: false},
+	{id:`action_formatter`, label:`Meeting Action Identifier & Development Formatter`, type:"suggester", options:teamMemberBasenames, allowCustomInput: false},	
+	{id:`scribe_researcher`, label:`Meeting Scribe & Development Researcher`, type:"suggester", options:teamMemberBasenames, allowCustomInput: false},
+	{id:`date_start`, label:`Assignment Release Date`, type:"date"},
+	{id:`date_deadline`, label:`Assignment Due Date`, type:"date"}
+],{
+title: `Capture ${fileTypeWords} for ${assignmentProperties[count].name}`,
+description: `Enter details, then view the file in the ${fileTypePluralWords} folder.`
+});
+}
+
+
+
 let tags = [];
 tags.push(fileType.toLowerCase())
 tags.push(`assignment_${newCount}`);
 
 let aliases = [];
-aliases.push(inputs.name);
+aliases.push(assignmentProperties[count].name);
 aliases.push(identifier + newCount);
 
 let dateStart = inputs.date_start.replace(/[@][A-z][A-z][A-z][A-z][:]/, "");
@@ -100,9 +129,9 @@ tp.hooks.on_all_templates_executed(async () => {
     await tp.app.fileManager.processFrontMatter(file, (frontmatter) => {
 	    frontmatter["fileType"] = fileType;
 	    frontmatter["assignmentNumber"] = assignmentNumber;
-	    frontmatter["name"] = inputs.assignment.name;
-	    frontmatter["relatedInstructions"] = `[[${inputs.assignment.fileType} - ${inputs.assignment.assignmentNumber} - ${inputs.assignment.name}]]`;
-	    frontmatter["relatedDeliverable"] = `[[Assignment_Deliverables/${inputs.assignment.fileType} - ${inputs.assignment.assignmentNumber} - ${inputs.assignment.name}]]`;
+	    frontmatter["name"] = assignmentProperties[count].name;
+	    frontmatter["relatedInstructions"] = `[[${assignmentProperties[count].fileType} - ${assignmentProperties[count].assignmentNumber} - ${assignmentProperties[count].name}]]`;
+	    frontmatter["relatedDeliverable"] = `[[Assignment_Deliverables/ADV${assignmentProperties[count].assignmentNumber}-${assignmentProperties[count].name.replaceAll(" ", "_")}|ADV${assignmentProperties[count].assignmentNumber}-${assignmentProperties[count].name.replaceAll(" ", "_")}]]`;
         frontmatter["dateStart"] = dateStart;
         frontmatter["dateDeadline"] = dateDeadline;
         frontmatter["facilitatorCommunicator"] = inputs.facilitator_communicator;

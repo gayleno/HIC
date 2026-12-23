@@ -23,26 +23,8 @@
               "icon": "lucide-file",
               "title": "template-Peer_Evaluation"
             }
-          },
-          {
-            "id": "f52e05a03fb02b94",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "00-sys_tools/templates/template-Peer_Evaluation.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": null,
-                "propertiesDisplay": null,
-                "inlineTitle": null
-              },
-              "icon": "lucide-file",
-              "title": "template-Peer_Evaluation"
-            }
           }
-        ],
-        "currentTab": 1
+        ]
       },
       {
         "id": "47f26b041e6a6029",
@@ -54,7 +36,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "00-sys_tools/assignment_instructions/Assignment Instructions - 3 - Current State Business Requirements.md",
+                "file": "00-sys_tools/assignment_instructions/Assignment Instructions - 2 - Risk Analysis and Phase Document.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -62,7 +44,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Assignment Instructions - 3 - Current State Business Requirements"
+              "title": "Assignment Instructions - 2 - Risk Analysis and Phase Document"
             }
           }
         ]
@@ -86,7 +68,7 @@
               "state": {
                 "sortOrder": "alphabetical",
                 "autoReveal": false,
-                "showSearch": false,
+                "showSearch": true,
                 "searchQuery": ""
               },
               "icon": "lucide-folder-closed",
@@ -231,36 +213,35 @@
       "k-plex:Open K-Plex canvas": false
     }
   },
-  "active": "f52e05a03fb02b94",
+  "active": "3df1de880cdc3ca8",
   "lastOpenFiles": [
-    "Business_Events/EVT3-Customer_Orders_Pizza.md",
-    "00-sys_tools/templates/template-Peer_Evaluation.md",
-    "Glossary_Records/GLS3-Capital.md",
-    "Objectives/OBJ1-Fix_time.md",
-    "Peer_Evaluations/PRE11-ASP2-TEM1-Gaylen_Sturko.md",
-    "Peer_Evaluations/Untitled.md",
-    "Peer_Evaluations/Untitled 2.md",
-    "Peer_Evaluations/PRE1-ASP1-TEM1-Gaylen_Sturko.md",
-    "Peer_Evaluations/PRE10-ASP2-TEM1-Gaylen_Sturko.md",
-    "Peer_Evaluations/PRE9-ASP2-TEM1-Gaylen_Sturko.md",
-    "Peer_Evaluations/PRE8-ASP2-TEM1-Gaylen_Sturko.md",
-    "Peer_Evaluations/PRE7-ASP2-TEM1-Gaylen_Sturko.md",
-    "Peer_Evaluations/PRE6-ASP2-TEM1-Gaylen_Sturko.md",
-    "Peer_Evaluations/Untitled 1.md",
-    "Peer_Evaluations/PRE5-ASP2-TEM1-Gaylen_Sturko.md",
-    "Peer_Evaluations/PRE4-ASP2-TEM1-Gaylen_Sturko.md",
-    "Peer_Evaluations/PRE3-ASP2-TEM1-Gaylen_Sturko.md",
-    "Peer_Evaluations/PRE2-ASP1-TEM1-Gaylen_Sturko.md",
+    "Assignment_Plans/ASP1-Vision_and_Scope.md",
+    "Assignment_Plans/ASP2-Risk_Analysis_and_Phase_Document.md",
+    "00-sys_tools/templates/template-Assignment_Plan.md",
+    "Assignment_Plans/ASP4-Future_State_Business_and_Product_Requirements.md",
+    "Assignment_Plans/ASP3-Current_State_Business_Requirements.md",
+    "00-sys_tools/templates/template-Assignment_Plan-backup.md",
+    "Assignment_Plans/ASP2-Risk_Analysis_and_Phase_Document.md",
+    "Assignment_Deliverables/ADV2-Risk_Analysis_and_Phase_Document.md",
+    "Assignment_Deliverables/ADV1-Vision_and_Scope.md",
+    "Assignment_Deliverables/ADV3-Current_State_Business_Requirements.md",
+    "Assignment_Plans/ASP1-2026_12_22.md",
+    "Assignment_Plans/ASP1-2026_12_22.md",
+    "Assignment_Plans/ASP1-2026_12_22.md",
     "00-sys_tools/templates/template-Meeting.md",
-    "Meetings/MTG1-2026_12_22.md",
-    "Team_Members/TEM1-Gaylen_Sturko.md",
-    "00-sys_tools/templates/template-Team_Member.md",
+    "00-sys_tools/templates/template-Peer_Evaluation.md",
     "00-sys_tools/templates/template-Stakeholder.md",
-    "00-sys_tools/templates/template-Risk.md",
-    "Peer_Evaluations/Peer_Evaluations.base",
-    "Team_Members",
+    "00-sys_tools/assignment_instructions/Assignment Instructions - 2 - Risk Analysis and Phase Document.md",
     "00-sys_tools/templates/template-Team_Role_Schedule.md",
     "00-sys_tools/templates/template-Business_Use_Case.md",
+    "Meetings/MTG1-2026_12_22.md",
+    "Peer_Evaluations/PRE1--TEM1-Gaylen.md",
+    "Team_Members/TEM1-Gaylen.md",
+    "Business_Events/EVT3-Customer_Orders_Pizza.md",
+    "Glossary_Records/GLS3-Capital.md",
+    "Objectives/OBJ1-Fix_time.md",
+    "Peer_Evaluations/Peer_Evaluations.base",
+    "Team_Members",
     "Assignment_Deliverables",
     "Team_Role_Schedules",
     "00-sys_tools/assignment_instructions",
