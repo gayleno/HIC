@@ -43,12 +43,20 @@
       "template": "00-sys_tools/templates/template-Diagram_Use_Case.md"
     },
     {
+      "folder": "Exclusions",
+      "template": "00-sys_tools/templates/template-Exclusion.md"
+    },
+    {
       "folder": "Functional_Requirements",
       "template": "00-sys_tools/templates/template-Functional_Requirement.md"
     },
     {
       "folder": "Glossary_Records",
       "template": "00-sys_tools/templates/template-Glossary_Record.md"
+    },
+    {
+      "folder": "Limitations",
+      "template": "00-sys_tools/templates/template-Limitation.md"
     },
     {
       "folder": "Meetings",
@@ -79,6 +87,10 @@
       "template": "00-sys_tools/templates/template-Stakeholder.md"
     },
     {
+      "folder": "Stakeholder_Engagements",
+      "template": "00-sys_tools/templates/template-Stakeholder_Engagement.md"
+    },
+    {
       "folder": "Team_Members",
       "template": "00-sys_tools/templates/template-Team_Member.md"
     },
@@ -90,7 +102,28 @@
   "file_templates": [],
   "syntax_highlighting": true,
   "syntax_highlighting_mobile": false,
-  "enabled_templates_hotkeys": [],
+  "enabled_templates_hotkeys": [
+    {
+      "template": "00-sys_tools/templates/template_insert-Quip.md",
+      "insert_enabled": true,
+      "create_enabled": false
+    },
+    {
+      "template": "00-sys_tools/templates/template_insert-Quote.md",
+      "insert_enabled": true,
+      "create_enabled": false
+    },
+    {
+      "template": "00-sys_tools/templates/template_insert-Question.md",
+      "insert_enabled": true,
+      "create_enabled": false
+    },
+    {
+      "template": "00-sys_tools/templates/template_insert-team_of_3-Agenda.md",
+      "insert_enabled": true,
+      "create_enabled": false
+    }
+  ],
   "startup_templates": [],
   "intellisense_render": "1",
   "ignore_folders_on_creation": [

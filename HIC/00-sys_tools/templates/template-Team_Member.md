@@ -32,23 +32,18 @@ console.log(`Folder is: ${folder}`)
 const folderPath = folder.path;
 console.log(`FolderPath is: ${folderPath}`);
 
-const bucFiles = app.vault.getMarkdownFiles()
-	.filter((file) => file.path.startsWith(`Business_Use_Cases`))
-console.log(`bucFiles:`, bucFiles)
-let bucBasenames = [];
-bucFiles.forEach((file) => {bucBasenames.push(file.basename)});
-console.log(`BUC basenames:`, bucBasenames)
-
 <!-- get information to generate file name and count number of files in relevant folder -->
 const inputs = await quickAddApi.requestInputs([
-	{id:`name`, label:`Name`, type:"suggester", options: names, placeholder:"e.g. Gaylen Sturko"},
+	{id:`name`, label:`Name`, type:"text", placeholder:"e.g. Gaylen Sturko"},
 	{id:`email`, label:`Email`, type:"text", placeholder:"e.g. gaylens@nait.ca"},
 	{id:`notes`, label:`Notes`, type:"textarea", placeholder:"Capture communication preferences"}
 ],{
 title: `Capture ${fileTypeWords}`,
 description: `Enter details, then view the file in the ${fileTypePluralWords} folder.`
 });
-filename = inputs.name.replaceAll(" ","_").toString();
+
+let name = inputs.name.replaceAll(" ","_").toString();
+filename = name;
 
 let count = await tp.user.incrementCount(folderPath);
 console.log(`original count is ${count}`);
@@ -67,18 +62,21 @@ newCount++
 }
 } while (countCheck != "PASS")
 let tags = [];
+tags.push(identifier + newCount);
 tags.push(fileType.toLowerCase())
 
 let aliases = [];
-aliases.push(inputs.name);
+aliases.push(name)
+aliases.push(name.replaceAll("_", " "));
 aliases.push(identifier + newCount);
+aliases.push(identifier + newCount + " - " + name.replaceAll("_", " "));
 
 <!-- update metadata properties -->
 tp.hooks.on_all_templates_executed(async () => {
     const file = tp.file.find_tfile(tp.file.path(true));
     await tp.app.fileManager.processFrontMatter(file, (frontmatter) => {
         frontmatter["fileType"] = fileType;
-        frontmatter["name"] = inputs.name;
+        frontmatter["name"] = name;
         frontmatter["email"] = inputs.email;
         frontmatter["notes"] = inputs.notes;
         frontmatter["identifier"] = identifier;

@@ -2,7 +2,7 @@ filters:
   and:
     - '!file.name.contains(".base")'
     - '!file.name.contains("template-")'
-    - file.tags.contains("assignment")
+    - file.tags.contains("assignment_plan")
 views:
   - type: table
     name: View

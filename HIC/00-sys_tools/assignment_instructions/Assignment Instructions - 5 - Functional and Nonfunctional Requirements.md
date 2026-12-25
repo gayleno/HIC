@@ -61,13 +61,14 @@ Maintain consistent formatting, use wikilinks ([[]]) to link to detailed documen
 >	- **7.2.6 Security Requirements**
 >	- **7.2.7 Cultural and Political Requirements**
 >	- **7.2.8 Legal Requirements**
-## Required Tasks
-1. Develop your work through the Obsidian vault you set up at the beginning of the semester. 
-2. Create your own fork for this assignment within your team's Github repository.
-3. Regularly push your work to the fork you created within your team's Github repository. 
-4. Perform your [[ASSIGNMENT_README#Basic Team Member Requirements|Basic Team Member Requirements]].
-5. Perform the relevant [[ASSIGNMENT_README#Development Role Requirements|Development Role Requirements]] for your assigned role.
-6. Perform the relevant [[ASSIGNMENT_README#Meeting Role Requirements|Meeting Role Requirements]] for your assigned role.
+
+> [!todo] ## Required Tasks
+> 1. Develop your work through the Obsidian vault you set up at the beginning of the semester. 
+> 2. Create your own fork for this assignment within your team's Github repository.
+> 3. Regularly push your work to the fork you created within your team's Github repository. 
+> 4. Perform your [[ASSIGNMENT_README#Basic Team Member Requirements|Basic Team Member Requirements]].
+> 5. Perform the relevant [[ASSIGNMENT_README#Development Role Requirements|Development Role Requirements]] for your assigned role.
+> 6. Perform the relevant [[ASSIGNMENT_README#Meeting Role Requirements|Meeting Role Requirements]] for your assigned role.
 ## Evaluation
 1. Assignment document in main of team's Github repository as of 11:59 pm on the assignment deadline is assessed using the relevant rubric provided in Brightspace.
 2. Assessed document grade represents overall team grade.

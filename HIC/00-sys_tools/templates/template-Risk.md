@@ -41,7 +41,7 @@ console.log(`BUC basenames:`, bucBasenames)
 
 <!-- get information to generate file name and count number of files in relevant folder -->
 const inputs = await quickAddApi.requestInputs([
-	{id:`name`, label:`Name`, type:"suggester", options: names, placeholder:"e.g. Validate Age"},
+	{id:`name`, label:`Name`, type:"text", options: names, placeholder:"e.g. Validate Age"},
 	{id:`description`, label:`Description`, type:"textarea", placeholder:`Describe the ${fileTypeWords} specifically, but concisely.` },
 	{id:`probability`, label:`Probability`, type:"slider", defaultValue: "3", sliderConfig: {min: 1, max: 5, step: 1} },
 	{id:`impact`, label:`Impact`, type:"slider", defaultValue: "3", sliderConfig: {min: 1, max: 5, step: 1} },
@@ -52,7 +52,9 @@ const inputs = await quickAddApi.requestInputs([
 title: `Capture ${fileTypeWords}`,
 description: `Enter details, then view the file in the ${fileTypePluralWords} folder.`
 });
-filename = inputs.name.replaceAll(" ","_").toString();
+
+let name = inputs.name.replaceAll(" ","_").toString();
+filename = name;
 
 let count = await tp.user.incrementCount(folderPath);
 console.log(`original count is ${count}`);
@@ -71,18 +73,21 @@ newCount++
 }
 } while (countCheck != "PASS")
 let tags = [];
+tags.push(identifier + newCount);
 tags.push(fileType.toLowerCase())
 
 let aliases = [];
-aliases.push(inputs.name);
+aliases.push(name)
+aliases.push(name.replaceAll("_", " "));
 aliases.push(identifier + newCount);
+aliases.push(identifier + newCount + " - " + name.replaceAll("_", " "));
 
 <!-- update metadata properties -->
 tp.hooks.on_all_templates_executed(async () => {
     const file = tp.file.find_tfile(tp.file.path(true));
     await tp.app.fileManager.processFrontMatter(file, (frontmatter) => {
         frontmatter["fileType"] = fileType;
-        frontmatter["name"] = inputs.name;
+        frontmatter["name"] = name;
         frontmatter["description"] = inputs.description;
         frontmatter["probability"] = inputs.probability;
         frontmatter["impact"] = inputs.impact;

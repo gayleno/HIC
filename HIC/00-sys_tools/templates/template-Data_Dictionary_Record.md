@@ -32,20 +32,6 @@ console.log(`Folder is: ${folder}`)
 const folderPath = folder.path;
 console.log(`FolderPath is: ${folderPath}`);
 
-const bucFiles = app.vault.getMarkdownFiles()
-	.filter((file) => file.path.startsWith(`Business_Use_Cases`))
-console.log(`bucFiles:`, bucFiles)
-let bucBasenames = [];
-bucFiles.forEach((file) => {bucBasenames.push(file.basename)});
-console.log(`BUC basenames:`, bucBasenames)
-
-const pucFiles = app.vault.getMarkdownFiles()
-	.filter((file) => file.path.startsWith(`Product_Use_Cases`))
-console.log(`pucFiles:`, pucFiles)
-let pucBasenames = [];
-pucFiles.forEach((file) => {pucBasenames.push(file.basename)});
-console.log(`PUC basenames:`, pucBasenames)
-
 const stakeholderFiles = app.vault.getMarkdownFiles()
 	.filter((file) => file.path.startsWith("Stakeholders"))
 console.log(stakeholderFiles)
@@ -54,16 +40,16 @@ stakeholderFiles.forEach((file) => {stakeholderBasenames.push(file.basename)});
 console.log("Stakeholder basenames", stakeholderBasenames)
 <!-- get information to generate file name and count number of files in relevant folder -->
 const inputs = await quickAddApi.requestInputs([
-	{id:`name`, label:`Name`, type:"suggester", options: names, placeholder:"e.g. Validate Age"},
-	{id:`description`, label:`Description`, type:"textarea", placeholder:`Describe the ${fileTypeWords} specifically, but concisely.` },
-	{id:`originator`, label:`Originator`, type:"suggester", options: stakeholderBasenames, allowCustomInput: false},
-	{id:`related_buc`, label:`Related Business Use Case`, type:"suggester", options: bucBasenames, suggesterConfig: {allowCustomInput: false, multiSelect: true, returnArray: true}},
-	{id:`related_puc`, label:`Related Product Use Case`, type:"suggester", options: pucBasenames, suggesterConfig: {allowCustomInput: false, multiSelect: true, returnArray: true}}
+	{id:`name`, label:`Name`, type:"text", options: names, placeholder:"e.g. CustomerName"},
+	{id:`description`, label:`Description`, type:"textarea", placeholder:`e.g. The first name of the customer` },
+	{id:`originator`, label:`Originator`, type:"suggester", options: stakeholderBasenames, allowCustomInput: false, placeholder: "Select the stakeholder who described the data, the first time you heard it."}
 ],{
 title: `Capture ${fileTypeWords}`,
 description: `Enter details, then view the file in the ${fileTypePluralWords} folder.`
 });
-filename = inputs.name.replaceAll(" ","_").toString();
+
+let name = inputs.name.replaceAll(" ","_").toString();
+filename = name
 
 let count = await tp.user.incrementCount(folderPath);
 console.log(`original count is ${count}`);
@@ -81,27 +67,30 @@ countCheck = "PASS"
 newCount++
 }
 } while (countCheck != "PASS")
+
 let tags = [];
+tags.push(identifier + newCount);
+tags.push(fileType.toLowerCase())
 
 let aliases = [];
-aliases.push(inputs.name);
+aliases.push(name)
+aliases.push(name.replaceAll("_", " "));
 aliases.push(identifier + newCount);
+aliases.push(identifier + newCount + " - " + name.replaceAll("_", " "));
 
-tags.push(fileType.toLowerCase())
+
 <!-- update metadata properties -->
 tp.hooks.on_all_templates_executed(async () => {
     const file = tp.file.find_tfile(tp.file.path(true));
     await tp.app.fileManager.processFrontMatter(file, (frontmatter) => {
         frontmatter["fileType"] = fileType;
-        frontmatter["name"] = inputs.name;
+        frontmatter["name"] = name;
         frontmatter["description"] = inputs.description;
         frontmatter["originator"] = `[[${inputs.originator}]]`;
         frontmatter["identifier"] = identifier;
         frontmatter["count"] = newCount;
         frontmatter["tags"] = tags;
         frontmatter["aliases"] = aliases;
-        frontmatter["relatedBuc"] = `[[${inputs.related_buc}]]`;
-        frontmatter["relatedPuc"] = `[[${inputs.related_puc}]]`;
     });
 });
 -%>

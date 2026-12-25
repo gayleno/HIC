@@ -7,5 +7,6 @@
     "/.*\\.base/",
     "/.*screenshot-set_up/",
     "/.*README/"
-  ]
+  ],
+  "readableLineLength": true
 }

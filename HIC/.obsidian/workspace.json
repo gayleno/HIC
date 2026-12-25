@@ -4,16 +4,17 @@
     "type": "split",
     "children": [
       {
-        "id": "7e614047100079b6",
+        "id": "8d07c065e235aa42",
         "type": "tabs",
+        "dimension": 52.6117393645665,
         "children": [
           {
-            "id": "f286c624b9872b76",
+            "id": "023128a14de2d773",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "00-sys_tools/templates/template-Peer_Evaluation.md",
+                "file": "00-sys_tools/templates/template_insert-team_of_3-Agenda.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,22 +22,23 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "template-Peer_Evaluation"
+              "title": "template_insert-team_of_3-Agenda"
             }
           }
         ]
       },
       {
-        "id": "47f26b041e6a6029",
+        "id": "a64eaa7280af8dbc",
         "type": "tabs",
+        "dimension": 47.3882606354335,
         "children": [
           {
-            "id": "253129b0aca97dd0",
+            "id": "6c4ca4a6ef2de4e4",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "00-sys_tools/assignment_instructions/Assignment Instructions - 2 - Risk Analysis and Phase Document.md",
+                "file": "00-sys_tools/assignment_basic_roles/Iterating Documentation.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -44,7 +46,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Assignment Instructions - 2 - Risk Analysis and Phase Document"
+              "title": "Iterating Documentation"
             }
           }
         ]
@@ -109,7 +111,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 575.5
+    "width": 350.5
   },
   "right": {
     "id": "3c16640b6733d806",
@@ -213,43 +215,44 @@
       "k-plex:Open K-Plex canvas": false
     }
   },
-  "active": "3df1de880cdc3ca8",
+  "active": "023128a14de2d773",
   "lastOpenFiles": [
-    "Assignment_Plans/ASP1-Vision_and_Scope.md",
-    "Assignment_Plans/ASP2-Risk_Analysis_and_Phase_Document.md",
-    "00-sys_tools/templates/template-Assignment_Plan.md",
-    "Assignment_Plans/ASP4-Future_State_Business_and_Product_Requirements.md",
-    "Assignment_Plans/ASP3-Current_State_Business_Requirements.md",
-    "00-sys_tools/templates/template-Assignment_Plan-backup.md",
-    "Assignment_Plans/ASP2-Risk_Analysis_and_Phase_Document.md",
-    "Assignment_Deliverables/ADV2-Risk_Analysis_and_Phase_Document.md",
-    "Assignment_Deliverables/ADV1-Vision_and_Scope.md",
-    "Assignment_Deliverables/ADV3-Current_State_Business_Requirements.md",
-    "Assignment_Plans/ASP1-2026_12_22.md",
-    "Assignment_Plans/ASP1-2026_12_22.md",
-    "Assignment_Plans/ASP1-2026_12_22.md",
     "00-sys_tools/templates/template-Meeting.md",
-    "00-sys_tools/templates/template-Peer_Evaluation.md",
-    "00-sys_tools/templates/template-Stakeholder.md",
-    "00-sys_tools/assignment_instructions/Assignment Instructions - 2 - Risk Analysis and Phase Document.md",
-    "00-sys_tools/templates/template-Team_Role_Schedule.md",
-    "00-sys_tools/templates/template-Business_Use_Case.md",
-    "Meetings/MTG1-2026_12_22.md",
-    "Peer_Evaluations/PRE1--TEM1-Gaylen.md",
-    "Team_Members/TEM1-Gaylen.md",
-    "Business_Events/EVT3-Customer_Orders_Pizza.md",
-    "Glossary_Records/GLS3-Capital.md",
-    "Objectives/OBJ1-Fix_time.md",
+    "00-sys_tools/templates/template_insert-team_of_3-Agenda.md",
+    "00-sys_tools/assignment_meeting_roles/Action Identifier.md",
+    "00-sys_tools/assignment_development_roles/Formatter.md",
+    "00-sys_tools/assignment_basic_roles/Iterating Documentation.md",
+    "00-sys_tools/templates/template-Assignment_Plan.md",
+    "00-sys_tools/assignment_development_roles/Communicator.md",
+    "00-sys_tools/assignment_meeting_roles/Meeting Facilitator.md",
+    "00-sys_tools/assignment_meeting_roles/Attendance Tracker.md",
+    "00-sys_tools/assignment_development_roles/Collator.md",
+    "00-sys_tools/assignment_development_roles/Researcher.md",
+    "00-sys_tools/templates/template_insert-Quote.md",
+    "00-sys_tools/assignment_instructions/Assignment Instructions - 4 - Future State Business and Product Requirements.md",
+    "00-sys_tools/assignment_instructions/Assignment Instructions - 5 - Functional and Nonfunctional Requirements.md",
+    "Stakeholder_Engagements/Stakeholder_Engagements.base",
+    "Stakeholder_Engagements/SKE1-2026_12_25.md",
+    "00-sys_tools/templates/template-Product_Use_Case.md",
+    "00-sys_tools/templates/template-Exclusion.md",
+    "ASSIGNMENT_README.md",
+    "00-sys_tools/assignment_development_roles/assignment_development_roles.md",
+    "00-sys_tools/templates/template_insert-Quip.md",
+    "00-sys_tools/templates/template_insert-Question.md",
+    "00-sys_tools/templates/template-Stakeholder_Engagement.md",
+    "Team_Members/Team_Members.base",
+    "Stakeholder_Engagements",
+    "Assignment_Plans/ASP1-Vision_and_Scope.md",
+    "Team_Members/Untitled.md",
+    "Assignment_Deliverables/ADV5-Functional_and_Nonfunctional_Requirements.md",
+    "README.md",
+    "Stakeholders/Stakeholders.base",
+    "Non_Functional_Requirements/Non_Functional_Requirements.base",
     "Peer_Evaluations/Peer_Evaluations.base",
-    "Team_Members",
-    "Assignment_Deliverables",
-    "Team_Role_Schedules",
-    "00-sys_tools/assignment_instructions",
-    "00-sys_tools/assignment_meeting_roles/assignment_meeting_roles.base",
-    "00-sys_tools/assignment_development_roles/assignment_development_roles.base",
-    "00-sys_tools/assignment_basic_roles/assignment_basic_roles.base",
-    "00-sys_tools/assignment_development_roles",
-    "00-sys_tools/assignment_basic_roles",
+    "Product_Use_Cases/Product_Use_Cases.base",
+    "Risks/Risks.base",
+    "Team_Role_Schedules/Team_Role_Schedules.base",
+    "Limitations/Limitations.base",
     "00-sys_tools/attachments/screenshot-Templater_Settings-Folder_templates.png",
     "00-sys_tools/attachments/screenshot-Templater_Settings-Folder_templates.png"
   ]

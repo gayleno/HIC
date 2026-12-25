@@ -7,7 +7,9 @@
   "searchNestedChoices": true,
   "templateFolderLauncherRow": "bottom",
   "devMode": false,
-  "templateFolderPaths": [],
+  "templateFolderPaths": [
+    "00-sys_tools/templates"
+  ],
   "announceUpdates": "major",
   "version": "2.34.1",
   "globalVariables": {},

@@ -75,15 +75,27 @@ let teamMemberBasenames = [];
 teamMemberFiles.forEach((file) => {teamMemberBasenames.push(file.basename)});
 console.log("Team Member basenames", teamMemberBasenames)
 
-const teamSize = await quickAddApi.yesNoPrompt(
-	"Does your team have exactly 3 members?",
-	"Confirm your team has exactly 3 members."
+const teamSizeBool = await quickAddApi.yesNoPrompt(
+	"Team Size",
+	"Does your team have exactly 3 members?"
 )
-console.log("3 member team:", teamSize);
+
+let teamSize = 3;
+if (teamSizeBool != true) {
+	teamSize = 4;
+}
+console.log("Team size:", teamSize);
+
+await quickAddApi.infoDialog(
+	"Team Size Selected",
+	[
+		`Your team has ${teamSize} members`,
+		"If your team size is incorrect, cancel the creation of this note by pressing `ESC` on your keyboard when the next window opens."
+	]
+)
 
 let inputs = [];
-if (teamSize == true) {
-console.log("team size is true")
+if (teamSize == 3) {
 <!-- get information to generate file name and count number of files in relevant folder -->
 inputs = await quickAddApi.requestInputs([
 	{id:`facilitator_communicator`, label:`Meeting Facilitator & Development Communicator`, type:"suggester", options:teamMemberBasenames, allowCustomInput: false},
@@ -96,9 +108,7 @@ title: `Capture ${fileTypeWords} for ${assignmentProperties[count].name}`,
 description: `Enter details, then view the file in the ${fileTypePluralWords} folder.`
 });
 } else {
-console.log("team size is else")
 inputs = await quickAddApi.requestInputs([
-	{id:`assignment`, label:`Assignment`, type:"suggester", options: assignmentProperties, displayOptions: (file) => file.name, allowCustomInput: false},
 	{id:`facilitator_communicator`, label:`Meeting Facilitator &\nDevelopment Communicator`, type:"suggester", options:teamMemberBasenames, allowCustomInput: false},
 	{id:`attendance_collator`, label:`Meeting Attendance Tracker & Development Collator`, type:"suggester", options:teamMemberBasenames, allowCustomInput: false},
 	{id:`action_formatter`, label:`Meeting Action Identifier & Development Formatter`, type:"suggester", options:teamMemberBasenames, allowCustomInput: false},	

@@ -1,0 +1,8 @@
+filters:
+  and:
+    - '!file.name.contains(".base")'
+    - '!file.name.contains("template-")'
+    - file.tags.contains("team_role_schedule")
+views:
+  - type: table
+    name: View

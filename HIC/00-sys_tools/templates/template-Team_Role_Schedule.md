@@ -56,8 +56,8 @@ console.log(`Folder is: ${folder}`)
 const folderPath = folder.path;
 console.log(`FolderPath is: ${folderPath}`);
 
-
-filename = fileType;
+let name = fileType;
+filename = name;
 console.log(filename);
 filename = filename.replaceAll(" ","_").toString();
 console.log(filename);
@@ -79,11 +79,14 @@ newCount++
 }
 } while (countCheck != "PASS")
 let tags = [];
+tags.push(identifier + newCount);
 tags.push(fileType.toLowerCase())
 
 let aliases = [];
-aliases.push("team-role-schedule");
+aliases.push(name)
+aliases.push(name.replaceAll("_", " "));
 aliases.push(identifier + newCount);
+aliases.push(identifier + newCount + " - " + name.replaceAll("_", " "));
 
 
 <!-- update metadata properties -->

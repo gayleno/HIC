@@ -1,5 +1,9 @@
 {
   "showRibbon": true,
   "cssTheme": "Flexoki",
-  "accentColor": ""
+  "accentColor": "",
+  "enabledCssSnippets": [
+    "540px-line-length",
+    "task-icons"
+  ]
 }

@@ -1,5 +1,5 @@
 
-> [!important] Add tags for each relevant concept that came up in this meeting
+> [!important] Add tags for each relevant concept that came up in this meeting, insert a `template_insert-team_of_#-agenda` under the Agenda heading, record relevant notes, and identify and record action items for each team mate before the meeting is over.
 <%*
 <!-- modify these two fields as required -->
 const fileType = "Meeting";
@@ -46,14 +46,16 @@ console.log("Team Member basenames", teamMemberBasenames)
 const inputs = await quickAddApi.requestInputs([
 	{id:`date`, label:`Date`, type:"date", defaultValue: "today", dateFormat: "YYYY-MM-DD"},
 	{id:`description`, label:`Description`, type:"textarea", placeholder:`Describe the ${fileTypeWords} specifically, but concisely.` },
-	{id:`team_members`, label:`teamMembers in attendance`, type:"suggester", options:teamMemberBasenames, suggesterConfig: {allowCustomInput: false, multiSelect: true, returnArray: true}},
+	{id:`team_members`, label:`Team Members in Attendance`, type:"suggester", options:teamMemberBasenames, suggesterConfig: {allowCustomInput: false, multiSelect: true, returnArray: true}},
 ],{
 title: `Capture ${fileTypeWords}`,
 description: `Enter details, then view the file in the ${fileTypePluralWords} folder.`
 });
 
 console.log(`date is ${inputs.date}`);
-filename = inputs.date.replaceAll("-","_").toString();
+
+let name = inputs.date.replaceAll("-","_").toString();
+filename = name;
 
 
 let count = await tp.user.incrementCount(folderPath);
@@ -76,13 +78,14 @@ countCounter++;
 }
 } while (countCheck != "PASS" && countCounter < 3)
 let tags = [];
+tags.push(identifier + newCount);
 tags.push(fileType.toLowerCase())
 
 let aliases = [];
-aliases.push(inputs.name);
+aliases.push(name)
+aliases.push(name.replaceAll("_", " "));
 aliases.push(identifier + newCount);
-
-
+aliases.push(identifier + newCount + " - " + name.replaceAll("_", " "));
 
 let selectedTeamMemberLinks = [];
 inputs.team_members.forEach((file) => selectedTeamMemberLinks.push(`[[${file}]]`));
@@ -102,3 +105,8 @@ tp.hooks.on_all_templates_executed(async () => {
     });
 });
 -%>
+## Agenda
+
+## Meeting Notes
+
+## Action Items

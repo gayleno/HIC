@@ -46,8 +46,7 @@ const inputs = await quickAddApi.requestInputs([
 	{id:`verb`, label:`Single Verb`, type:"text", placeholder:"e.g. Orders"},
 	{id:`noun`, label:`Noun or Adjective Noun`, type:"text", placeholder:"e.g. Pizza or Multiple Pizzas"},
 	{id:`inputs`, label:`Inputs`, type:"text", placeholder:"e.g. Pizza Details"},
-	{id:`outputs`, label:`Outputs`, type:"text", placeholder:"e.g. Order Confirmation"},
-	{id:`related_buc`, label:`Related Business Use Case`, type:"suggester", options: bucBasenames, allowCustomInput: false}
+	{id:`outputs`, label:`Outputs`, type:"text", placeholder:"e.g. Order Confirmation"}
 ],{
 title: `Capture ${fileTypeWords}`,
 description: `Enter details, then view the file in the ${fileTypePluralWords} folder.`
@@ -56,7 +55,8 @@ description: `Enter details, then view the file in the ${fileTypePluralWords} fo
 const related_bucs = [[inputs.related_buc]];
 console.log("Related bucs:", related_bucs);
 
-filename = inputs.actor + "_" + inputs.verb + "_" + inputs.noun
+let name = inputs.actor + "_" + inputs.verb + "_" + inputs.noun
+filename = name
 filename = filename.replaceAll(" ","_").toString();
 
 let count = await tp.user.incrementCount(folderPath);
@@ -75,12 +75,15 @@ countCheck = "PASS"
 newCount++
 }
 } while (countCheck != "PASS")
+
 let tags = [];
 tags.push(fileType.toLowerCase())
 
 let aliases = [];
-aliases.push(inputs.actor + " " + inputs.verb + " " + inputs.noun);
+aliases.push(name)
+aliases.push(name.replaceAll("_", " "));
 aliases.push(identifier + newCount);
+aliases.push(identifier + newCount + " - " + name.replaceAll("_", " "));
 
 
 <!-- update metadata properties -->
@@ -88,6 +91,7 @@ tp.hooks.on_all_templates_executed(async () => {
     const file = tp.file.find_tfile(tp.file.path(true));
     await tp.app.fileManager.processFrontMatter(file, (frontmatter) => {
 	    frontmatter["fileType"] = fileType;
+	    frontmatter["name"] = name;
         frontmatter["actor"] = inputs.actor;
         frontmatter["verb"] = inputs.verb;
         frontmatter["noun"] = inputs.noun;
@@ -97,7 +101,6 @@ tp.hooks.on_all_templates_executed(async () => {
         frontmatter["count"] = newCount;
         frontmatter["tags"] = tags;
         frontmatter["aliases"] = aliases;
-        frontmatter["relatedBuc"] = `[[${related_bucs}]]`;
     });
 });
 -%>

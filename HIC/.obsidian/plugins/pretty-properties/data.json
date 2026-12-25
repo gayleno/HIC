@@ -3,7 +3,10 @@
     "identifier",
     "count",
     "file-type",
-    "excalidraw-plugin"
+    "excalidraw-plugin",
+    "aliases",
+    "fileType",
+    "assignmentNumber"
   ],
   "markdownProperties": [],
   "propertyPillColors": {},

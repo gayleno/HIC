@@ -61,7 +61,8 @@ const inputs = await quickAddApi.requestInputs([
 title: `Capture ${fileTypeWords}`,
 description: `Enter details, then view the file in the ${fileTypePluralWords} folder.`
 });
-filename = inputs.team_member.replaceAll(" ","_").toString();
+let name = inputs.team_member.replaceAll(" ","_").toString();
+filename = name;
 
 let selectedTeamMemberLink = `[[${inputs.team_member}]]`;
 
@@ -123,10 +124,14 @@ newCount++
 }
 } while (countCheck != "PASS")
 let tags = [];
+tags.push(identifier + newCount);
 tags.push(fileType.toLowerCase())
 
 let aliases = [];
+aliases.push(name)
+aliases.push(name.replaceAll("_", " "));
 aliases.push(identifier + newCount);
+aliases.push(identifier + newCount + " - " + name.replaceAll("_", " "));
 
 <!-- update metadata properties -->
 tp.hooks.on_all_templates_executed(async () => {

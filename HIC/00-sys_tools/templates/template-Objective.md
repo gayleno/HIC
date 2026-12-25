@@ -49,7 +49,7 @@ console.log("Stakeholder basenames", stakeholderBasenames)
 
 <!-- get information to generate file name and count number of files in relevant folder -->
 const inputs = await quickAddApi.requestInputs([
-	{id:`name`, label:`Name`, type:"suggester", options: names, placeholder:"e.g. Validate Age"},	
+	{id:`name`, label:`Name`, type:"text", options: names, placeholder:"e.g. Validate Age"},	
 	{id:`description`, label:`Description`, type:"textarea", placeholder:`Describe the ${fileTypeWords} using the SMART framework, considering that measurability is handled below.` },
 	{id:`measure`, label:`Measurement method`, type:"textarea", placeholder:"Describe exactly what must be quantified, in order to determine whether the objective has successfully been met."},
 	{id:`target`, label:`Target`, type:"textarea", placeholder:"Describe exactly the threshold where the measurement would flip from FAILED to PASSED."},
@@ -59,7 +59,9 @@ const inputs = await quickAddApi.requestInputs([
 title: `Capture ${fileTypeWords}`,
 description: `Enter details, then view the file in the ${fileTypePluralWords} folder.`
 });
-filename = inputs.name.replaceAll(" ","_").toString();
+
+let name = inputs.name.replaceAll(" ","_").toString();
+filename = name;
 
 let count = await tp.user.incrementCount(folderPath);
 console.log(`original count is ${count}`);
@@ -78,18 +80,21 @@ newCount++
 }
 } while (countCheck != "PASS")
 let tags = [];
+tags.push(identifier + newCount);
 tags.push(fileType.toLowerCase())
 
 let aliases = [];
-aliases.push(inputs.name);
+aliases.push(name)
+aliases.push(name.replaceAll("_", " "));
 aliases.push(identifier + newCount);
+aliases.push(identifier + newCount + " - " + name.replaceAll("_", " "));
 
 <!-- update metadata properties -->
 tp.hooks.on_all_templates_executed(async () => {
     const file = tp.file.find_tfile(tp.file.path(true));
     await tp.app.fileManager.processFrontMatter(file, (frontmatter) => {
         frontmatter["fileType"] = fileType;
-        frontmatter["name"] = inputs.name;
+        frontmatter["name"] = name;
         frontmatter["description"] = inputs.description;
         frontmatter["measure"] = inputs.measure;
         frontmatter["target"] = inputs.target;
