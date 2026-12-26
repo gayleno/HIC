@@ -75,17 +75,15 @@ let teamMemberBasenames = [];
 teamMemberFiles.forEach((file) => {teamMemberBasenames.push(file.basename)});
 console.log("Team Member basenames", teamMemberBasenames)
 
-const teamSizeBool = await quickAddApi.yesNoPrompt(
-	"Team Size",
-	"Does your team have exactly 3 members?"
+let teamSize = await quickAddApi.suggester(
+	["3",
+	"4"],
+	["3",
+	"4"],
+	"What is the size of your team?",
+	true
 )
-
-let teamSize = 3;
-if (teamSizeBool != true) {
-	teamSize = 4;
-}
 console.log("Team size:", teamSize);
-
 await quickAddApi.infoDialog(
 	"Team Size Selected",
 	[

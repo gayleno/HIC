@@ -44,9 +44,9 @@ console.log("Stakeholder basenames", stakeholderBasenames)
 
 <!-- get information to generate file name and count number of files in relevant folder -->
 const inputs = await quickAddApi.requestInputs([
-	{id:`date`, label:`Date`, type:"date", defaultValue: "today", dateFormat: "YYYY-MM-DD"},
-	{id:`description`, label:`Description`, type:"textarea", placeholder:`Describe the ${fileTypeWords} specifically, but concisely.` },
 	{id:`stakeholders`, label:`Stakeholders in Attendance`, type:"suggester", options:stakeholderBasenames, suggesterConfig: {allowCustomInput: false, multiSelect: true, returnArray: true}},
+	{id:`date`, label:`Date`, type:"date", defaultValue: "today", dateFormat: "YYYY-MM-DD"},
+	{id:`description`, label:`Description`, type:"textarea", placeholder:`Describe the ${fileTypeWords} specifically, but concisely.` }	
 ],{
 title: `Capture ${fileTypeWords}`,
 description: `Enter details, then view the file in the ${fileTypePluralWords} folder.`
@@ -105,3 +105,4 @@ tp.hooks.on_all_templates_executed(async () => {
     });
 });
 -%>
+![[Capturing Information#Information Capture Hotkeys]]

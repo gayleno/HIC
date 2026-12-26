@@ -13,7 +13,7 @@ For teams of 3, development roles include [[Collator]], [[Communicator]], and [[
 
 Meeting roles for teams of 3 are [[Action Identifier]], [[Attendance Tracker]], and [[Meeting Facilitator]]. Teams of 4 add a [[Meeting Scribe]].
 
->[!warning] Your team should begin by identifying who will play each role for each assignment.
+>[!warning] Your team should begin by identifying who will play each role for each assignment, using the [[ASSIGNMENT_README#Quick Start Guide|Quick Start Guide]] below.
 
 ### Fulfilling Role Requirements
 You are responsible for fulfilling your requirements: as a team member; in your designated meeting role; in your designated development role. Fulfilling these requirements provides a reliable process through which you collaborate with your team to produce a single final deliverable for each assignment. This single deliverable is evaluated against the rubric for a team grade, but the collaborative nature of the document prevents accurate evaluation of individual engagement with the process. In other words, the team mark does not reflect effort or consistent application of the process on behalf of any of the team members. 
@@ -83,3 +83,31 @@ Refer to relevant assignment-specific instructions to understand the purpose of 
 >3. [[Assignment Instructions - 3 - Current State Business Requirements|Assignment 3 - Current State Business Requirements]]
 >4. [[Assignment Instructions - 4 - Future State Business and Product Requirements|Assignment 4 - Future State Business and Product Requirements]]
 >5. [[Assignment Instructions - 5 - Functional and Nonfunctional Requirements|Assignment 5 - Functional and Nonfunctional Requirements]]
+
+## Quick Start Guide
+
+> [!attention] Pay close attention to the order of the steps in this guide.
+
+1. Before the first team meeting:
+	1. Read the ASSIGNMENT_README and check out all linked files.
+2. During the first team meeting, any single team member creates files and pushes them to the team's repository. After uploading, other team members pull the files. Create the following files:
+	- [ ] A `Team_Member` file in the `Team_Members/` folder for each member of the team.
+		1. Team member right-clicks on the `Team_Members/` folder, and selects `New note`.
+		2. System creates new note with filename `Untitled` in `Team_Members/` folder, then displays note in most recent active leaflet of Obsidian window.
+		3. System plugin Templater is triggered by creation of new note.
+			1. System plugin Templater checks for templates associated with `Team_Members/` folder.
+			2. System plugin Templater applies template file related to `Team_Members/` folder.
+				1. Applied `template-Team_Member` prompts for name, email, and notes.
+				2. Team member inputs information for each relevant field, then presses `Submit`.
+				3. Applied `template-Team_Member` closes popup modal to end interaction.
+			3. System plugin Templater updates note information with information from applied template.
+	- [ ] `Assignment_Plan` files for each of the five assignments, assigning roles to teammates (you need Team_Member files created first)
+		1. Team member right-clicks on the `Assignment_Plans/` folder, and selects `New note`.
+		2. System creates new note with filename `Untitled` in `Assignment_Plans/` folder, then displays note in most recent active leaflet of Obsidian window.
+		3. System plugin Templater is triggered by creation of new note.
+			1. System plugin Templater checks for templates associated with `Assignment_Plans/` folder.
+			2. System plugin Templater applies template file related to `Assignment_Plans/` folder.
+				1. Applied `template-Assignment_Plan` asks to .
+				2. Team member inputs information for each relevant field, then presses `Submit`.
+				3. Applied `template-Assignment_Plan` closes popup modal to end interaction.
+			3. System plugin Templater updates note information with information from applied template.

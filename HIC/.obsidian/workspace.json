@@ -14,7 +14,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "00-sys_tools/templates/template_insert-team_of_3-Agenda.md",
+                "file": "00-sys_tools/templates/template_insert-Attendance.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -22,7 +22,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "template_insert-team_of_3-Agenda"
+              "title": "template_insert-Attendance"
             }
           }
         ]
@@ -38,7 +38,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "00-sys_tools/assignment_basic_roles/Iterating Documentation.md",
+                "file": "Meetings/MTG1-2026_12_26.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -46,7 +46,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Iterating Documentation"
+              "title": "MTG1-2026_12_26"
             }
           }
         ]
@@ -215,44 +215,44 @@
       "k-plex:Open K-Plex canvas": false
     }
   },
-  "active": "023128a14de2d773",
+  "active": "6c4ca4a6ef2de4e4",
   "lastOpenFiles": [
+    "00-sys_tools/templates/template_insert-Attendance.md",
     "00-sys_tools/templates/template-Meeting.md",
-    "00-sys_tools/templates/template_insert-team_of_3-Agenda.md",
-    "00-sys_tools/assignment_meeting_roles/Action Identifier.md",
-    "00-sys_tools/assignment_development_roles/Formatter.md",
-    "00-sys_tools/assignment_basic_roles/Iterating Documentation.md",
-    "00-sys_tools/templates/template-Assignment_Plan.md",
-    "00-sys_tools/assignment_development_roles/Communicator.md",
-    "00-sys_tools/assignment_meeting_roles/Meeting Facilitator.md",
-    "00-sys_tools/assignment_meeting_roles/Attendance Tracker.md",
-    "00-sys_tools/assignment_development_roles/Collator.md",
-    "00-sys_tools/assignment_development_roles/Researcher.md",
-    "00-sys_tools/templates/template_insert-Quote.md",
-    "00-sys_tools/assignment_instructions/Assignment Instructions - 4 - Future State Business and Product Requirements.md",
-    "00-sys_tools/assignment_instructions/Assignment Instructions - 5 - Functional and Nonfunctional Requirements.md",
-    "Stakeholder_Engagements/Stakeholder_Engagements.base",
-    "Stakeholder_Engagements/SKE1-2026_12_25.md",
-    "00-sys_tools/templates/template-Product_Use_Case.md",
-    "00-sys_tools/templates/template-Exclusion.md",
-    "ASSIGNMENT_README.md",
-    "00-sys_tools/assignment_development_roles/assignment_development_roles.md",
-    "00-sys_tools/templates/template_insert-Quip.md",
-    "00-sys_tools/templates/template_insert-Question.md",
+    "Meetings/MTG1-2026_12_26.md",
+    "00-sys_tools/templates/template_insert-Attendance 1.md",
+    "00-sys_tools/templates/template-Stakeholder.md",
+    "Team_Members/TEM2-try.md",
+    "Team_Members/TEM3-guy.md",
+    "00-sys_tools/templates/template-Glossary_Record.md",
+    "00-sys_tools/templates/template-Peer_Evaluation.md",
+    "00-sys_tools/templates/template-Functional_Requirement.md",
+    "00-sys_tools/templates/template-Team_Role_Schedule.md",
+    "00-sys_tools/templates/template-Limitation.md",
+    "00-sys_tools/templates/template-Business_Event.md",
     "00-sys_tools/templates/template-Stakeholder_Engagement.md",
+    "00-sys_tools/templates/template-Team_Member.md",
+    "00-sys_tools/assignment_development_roles/Researcher.md",
+    "Team_Members/TEM1-gyt.md",
+    "00-sys_tools/templates/template-Assignment_Plan.md",
+    "Assignment_Plans/ASP1-Vision_and_Scope.md",
+    "ASSIGNMENT_README.md",
+    "Team_Members/Untitled 1.md",
+    "Assignment_Deliverables/ADV1-Vision_and_Scope.md",
+    "Assignment_Deliverables/Assignment_Deliverables.base",
+    "00-sys_tools/templates/template-Risk.md",
+    "00-sys_tools/assignment_instructions/Assignment Instructions - 1 - Vision and Scope.md",
+    "00-sys_tools/assignment_basic_roles/Capturing Information.md",
+    "00-sys_tools/assignment_basic_roles/Eliciting Information.md",
+    "Stakeholder_Engagements/Stakeholder_Engagements.base",
     "Team_Members/Team_Members.base",
     "Stakeholder_Engagements",
-    "Assignment_Plans/ASP1-Vision_and_Scope.md",
-    "Team_Members/Untitled.md",
-    "Assignment_Deliverables/ADV5-Functional_and_Nonfunctional_Requirements.md",
-    "README.md",
     "Stakeholders/Stakeholders.base",
     "Non_Functional_Requirements/Non_Functional_Requirements.base",
     "Peer_Evaluations/Peer_Evaluations.base",
     "Product_Use_Cases/Product_Use_Cases.base",
     "Risks/Risks.base",
     "Team_Role_Schedules/Team_Role_Schedules.base",
-    "Limitations/Limitations.base",
     "00-sys_tools/attachments/screenshot-Templater_Settings-Folder_templates.png",
     "00-sys_tools/attachments/screenshot-Templater_Settings-Folder_templates.png"
   ]

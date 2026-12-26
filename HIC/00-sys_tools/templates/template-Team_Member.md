@@ -86,3 +86,12 @@ tp.hooks.on_all_templates_executed(async () => {
     });
 });
 -%>
+## Attended Meetings
+```dataview
+LIST rows.file.link
+FROM [[]]
+WHERE contains(tags, "meeting")
+SORT count ASC
+GROUP BY date
+LIMIT 25
+```

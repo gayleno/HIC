@@ -42,11 +42,18 @@ let teamMemberBasenames = [];
 teamMemberFiles.forEach((file) => {teamMemberBasenames.push(file.basename)});
 console.log("Team Member basenames", teamMemberBasenames)
 
+const assignmentFiles = app.vault.getMarkdownFiles()
+	.filter((file) => file.path.startsWith(`Assignment_Deliverables`))
+	.sort();
+console.log(`files:`, assignmentFiles)
+
 <!-- get information to generate file name and count number of files in relevant folder -->
 const inputs = await quickAddApi.requestInputs([
+	{id:`assignment`, label: `Current Assignment`, type:"suggester", options: assignmentFiles, displayOptions: (file) => file.basename },
+	{id:`team_members`, label:`Team Members Expected to Attend`, type:"suggester", options:teamMemberBasenames, suggesterConfig: {allowCustomInput: false, multiSelect: true, returnArray: true}},
 	{id:`date`, label:`Date`, type:"date", defaultValue: "today", dateFormat: "YYYY-MM-DD"},
 	{id:`description`, label:`Description`, type:"textarea", placeholder:`Describe the ${fileTypeWords} specifically, but concisely.` },
-	{id:`team_members`, label:`Team Members in Attendance`, type:"suggester", options:teamMemberBasenames, suggesterConfig: {allowCustomInput: false, multiSelect: true, returnArray: true}},
+	
 ],{
 title: `Capture ${fileTypeWords}`,
 description: `Enter details, then view the file in the ${fileTypePluralWords} folder.`
@@ -57,6 +64,7 @@ console.log(`date is ${inputs.date}`);
 let name = inputs.date.replaceAll("-","_").toString();
 filename = name;
 
+let currentAssignment = `[[${inputs.assignment.basename}]]`
 
 let count = await tp.user.incrementCount(folderPath);
 console.log(`original count is ${count}`);
@@ -97,6 +105,7 @@ tp.hooks.on_all_templates_executed(async () => {
         frontmatter["fileType"] = fileType;
         frontmatter["date"] = inputs.date;
         frontmatter["description"] = inputs.description;
+        frontmatter["assignment"] = currentAssignment;
         frontmatter["identifier"] = identifier;
         frontmatter["count"] = newCount;
         frontmatter["tags"] = tags;

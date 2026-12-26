@@ -9,10 +9,9 @@ tags:
   - Researcher
   - Manage_Closely
 aliases:
-  - Researcher
   - ""
   - STK2
-role: Researcher
+role:
 organization: Pizza Palace
 classification: Primary
 notes: ""

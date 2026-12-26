@@ -16,7 +16,8 @@ During client meetings, keep simple notes in a single list using Tasks format (-
 > - [N] Once you have documented the Quote, click and it will transform to Documented
 > - [P] Once you have asked the Question, click and it will transform to Asked 
 
-> [!tip] Use hotkeys to quickly add Quips, Quotes, and Questions
+## Information Capture Hotkeys
+> [!tip] Press the following key combinations to quickly add relevant points
 > Create:
 > - [i] Quips by pressing Ctrl + Alt + 1
 > - [Q] Quotes by pressing Ctrl + Alt + 2

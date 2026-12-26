@@ -122,6 +122,11 @@
       "template": "00-sys_tools/templates/template_insert-team_of_3-Agenda.md",
       "insert_enabled": true,
       "create_enabled": false
+    },
+    {
+      "template": "00-sys_tools/templates/template_insert-Attendance.md",
+      "insert_enabled": true,
+      "create_enabled": false
     }
   ],
   "startup_templates": [],
