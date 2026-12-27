@@ -86,12 +86,40 @@ tp.hooks.on_all_templates_executed(async () => {
     });
 });
 -%>
-## Attended Meetings
+
+## On-time Meetings, Grouped by Assignment
 ```dataview
-LIST rows.file.link
+TABLE rows.file.link AS "Meeting", 
+	rows.date AS "Meeting Date"
 FROM [[]]
-WHERE contains(tags, "meeting")
+WHERE contains(tags, "<%`${identifier}${newCount}-onTime`%>")
 SORT count ASC
-GROUP BY date
-LIMIT 25
+GROUP BY assignment AS "Assignment"
+```
+# 5-minute Late Meetings, Grouped by Assignment
+```dataview
+TABLE rows.file.link AS "Meeting", 
+	rows.date AS "Meeting Date"
+FROM [[]]
+WHERE contains(tags, "<%`${identifier}${newCount}-5MinsLate`%>")
+SORT count ASC
+GROUP BY assignment AS "Assignment"
+```
+# 15-minute Late Meetings, Grouped by Assignment
+```dataview
+TABLE rows.file.link AS "Meeting", 
+	rows.date AS "Meeting Date"
+FROM [[]]
+WHERE contains(tags, "<%`${identifier}${newCount}-15MinsLate`%>")
+SORT count ASC
+GROUP BY assignment AS "Assignment"
+```
+# Absent Meetings, Grouped by Assignment
+```dataview
+TABLE rows.file.link AS "Meeting", 
+	rows.date AS "Meeting Date"
+FROM [[]]
+WHERE contains(tags, "<%`${identifier}${newCount}-absent`%>")
+SORT count ASC
+GROUP BY assignment AS "Assignment"
 ```

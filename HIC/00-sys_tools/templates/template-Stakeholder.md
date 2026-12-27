@@ -118,6 +118,7 @@ tp.hooks.on_all_templates_executed(async () => {
     });
 });
 -%>
+
 > [!important] Capture notes about specific stakeholders to help remember their specific interests, attitudes, beliefs and values, as well as personal information which can be used to build trust and strengthen relationships. 
 > Remember that stakeholders should first be considered for their role, because the role is their connection to the project. It is important to recognize the person in the role is a human being - and different people in the same role may act differently due to their cultural backgrounds, personal beliefs, goals, and values.
 

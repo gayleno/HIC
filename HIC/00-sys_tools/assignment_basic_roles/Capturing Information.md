@@ -19,11 +19,13 @@ During client meetings, keep simple notes in a single list using Tasks format (-
 ## Information Capture Hotkeys
 > [!tip] Press the following key combinations to quickly add relevant points
 > Create:
-> - [i] Quips by pressing Ctrl + Alt + 1
-> - [Q] Quotes by pressing Ctrl + Alt + 2
-> - [?] Questions by pressing Ctrl + Alt + 3
+> - [i] Quips by pressing Alt + ,
+> - [Q] Quotes by pressing Alt + .
+> - [?] Questions by pressing Alt + /
 > 
 > When in a task list, convert the task to:
-> - [i] Quips by pressing Alt + 1
-> - [Q] Quotes by pressing Alt + 2
-> - [?]  Questions by pressing Alt + 3
+> - [i] Quips by pressing Ctrl + ,
+> - [Q] Quotes by pressing Ctrl + .
+> - [?]  Questions by pressing Ctrl + /
+
+- [i] 

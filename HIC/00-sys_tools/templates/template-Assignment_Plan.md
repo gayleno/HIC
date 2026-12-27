@@ -140,6 +140,7 @@ tp.hooks.on_all_templates_executed(async () => {
 	    frontmatter["name"] = assignmentProperties[count].name;
 	    frontmatter["relatedInstructions"] = `[[${assignmentProperties[count].fileType} - ${assignmentProperties[count].assignmentNumber} - ${assignmentProperties[count].name}]]`;
 	    frontmatter["relatedDeliverable"] = `[[Assignment_Deliverables/ADV${assignmentProperties[count].assignmentNumber}-${assignmentProperties[count].name.replaceAll(" ", "_")}|ADV${assignmentProperties[count].assignmentNumber}-${assignmentProperties[count].name.replaceAll(" ", "_")}]]`;
+	    frontmatter["teamSize"] = teamSize;
         frontmatter["dateStart"] = dateStart;
         frontmatter["dateDeadline"] = dateDeadline;
         frontmatter["facilitatorCommunicator"] = inputs.facilitator_communicator;

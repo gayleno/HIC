@@ -1,12 +1,4 @@
 {
-  "obsidian-tasks-plugin:set-status-symbol-to-i": [
-    {
-      "modifiers": [
-        "Alt"
-      ],
-      "key": "1"
-    }
-  ],
   "templater-obsidian:00-sys_tools/templates/template-Quip.md": [
     {
       "modifiers": [
@@ -14,14 +6,6 @@
         "Mod"
       ],
       "key": "1"
-    }
-  ],
-  "obsidian-tasks-plugin:set-status-symbol-to-Q": [
-    {
-      "modifiers": [
-        "Alt"
-      ],
-      "key": "2"
     }
   ],
   "templater-obsidian:00-sys_tools/templates/template-Quote.md": [
@@ -33,14 +17,6 @@
       "key": "2"
     }
   ],
-  "obsidian-tasks-plugin:set-status-symbol-to-?": [
-    {
-      "modifiers": [
-        "Alt"
-      ],
-      "key": "3"
-    }
-  ],
   "templater-obsidian:00-sys_tools/templates/template-Question.md": [
     {
       "modifiers": [
@@ -48,6 +24,80 @@
         "Mod"
       ],
       "key": "3"
+    }
+  ],
+  "templater-obsidian:00-sys_tools/templates/template_insert-Attendance.md": [
+    {
+      "modifiers": [
+        "Alt"
+      ],
+      "key": "A"
+    }
+  ],
+  "templater-obsidian:00-sys_tools/templates/template_insert-Quip.md": [
+    {
+      "modifiers": [
+        "Alt"
+      ],
+      "key": ","
+    }
+  ],
+  "templater-obsidian:00-sys_tools/templates/template_insert-Quote.md": [
+    {
+      "modifiers": [
+        "Alt"
+      ],
+      "key": "."
+    }
+  ],
+  "templater-obsidian:00-sys_tools/templates/template_insert-Question.md": [
+    {
+      "modifiers": [
+        "Alt"
+      ],
+      "key": "/"
+    }
+  ],
+  "obsidian-tasks-plugin:set-status-symbol-to-i": [
+    {
+      "modifiers": [
+        "Mod"
+      ],
+      "key": ","
+    }
+  ],
+  "app:open-settings": [],
+  "obsidian-tasks-plugin:set-status-symbol-to-Q": [
+    {
+      "modifiers": [
+        "Mod"
+      ],
+      "key": "."
+    }
+  ],
+  "obsidian-tasks-plugin:set-status-symbol-to-?": [
+    {
+      "modifiers": [
+        "Mod"
+      ],
+      "key": "/"
+    }
+  ],
+  "editor:toggle-comments": [],
+  "templater-obsidian:00-sys_tools/templates/template_insert-team_of_3-Agenda.md": [
+    {
+      "modifiers": [
+        "Alt"
+      ],
+      "key": "3"
+    }
+  ],
+  "templater-obsidian:00-sys_tools/templates/template_insert-team_of_4-Agenda.md": [
+    {
+      "modifiers": [
+        "Alt"
+      ],
+      "key": "4"
     }
   ]
 }
