@@ -56,7 +56,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "00-sys_tools/templates/template_insert-team_of_3-Agenda.md",
+                "file": "Assignment_Deliverables/ADV5-Functional_and_Nonfunctional_Requirements.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -64,7 +64,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "template_insert-team_of_3-Agenda"
+              "title": "ADV5-Functional_and_Nonfunctional_Requirements"
             }
           }
         ]
@@ -235,19 +235,21 @@
   },
   "active": "6c4ca4a6ef2de4e4",
   "lastOpenFiles": [
+    "Assignment_Deliverables/ADV4-Future_State_Business_and_Product_Requirements.md",
+    "Assignment_Deliverables/ADV3-Current_State_Business_Requirements.md",
+    "Assignment_Deliverables/ADV2-Risk_Analysis_and_Phase_Document.md",
+    "Assignment_Deliverables/ADV1-Vision_and_Scope.md",
+    "00-sys_tools/templates/template_insert-team_of_3-Agenda.md",
     "Business_Events/EVT1-Customer_Orders_Pizza.md",
     "Business_Events/EVT2-Customer_Pays_Amount_Owing.md",
     "Business_Use_Cases/BUC1-Receiving_Orders.md",
     "Business_Use_Cases/BUC2-Receiving_Payments.md",
-    "00-sys_tools/templates/template_insert-team_of_3-Agenda.md",
-    "Assignment_Deliverables/ADV1-Vision_and_Scope.md",
     "Meetings/MTG1-2026_12_26.md",
     "Meetings/MTG4-2026_12_26.md",
     "Meetings/MTG5-2026_12_26.md",
     "Meetings/MTG2-2026_12_26.md",
     "Meetings/MTG3-2026_12_26.md",
     "Assignment_Plans/ASP1-Vision_and_Scope.md",
-    "Assignment_Deliverables/ADV2-Risk_Analysis_and_Phase_Document.md",
     "Assignment_Plans/ASP2-Risk_Analysis_and_Phase_Document.md",
     "Meetings/MTG6-2026_12_26.md",
     "00-sys_tools/templates/template-Glossary_Record.md",
@@ -259,8 +261,6 @@
     "00-sys_tools/templates/template-Stakeholder.md",
     "00-sys_tools/templates/template-Peer_Evaluation.md",
     "00-sys_tools/templates/template_insert-team_of_3-Agenda 1.md",
-    "00-sys_tools/templates/template_insert-Attendance.md",
-    "00-sys_tools/assignment_basic_roles/Eliciting Information.md",
     "Assignment_Deliverables/Assignment_Deliverables.base",
     "Non_Functional_Requirements/Non_Functional_Requirements.base",
     "Stakeholder_Engagements/Stakeholder_Engagements.base",

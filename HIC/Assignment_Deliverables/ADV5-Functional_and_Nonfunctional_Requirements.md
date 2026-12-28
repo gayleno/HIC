@@ -224,7 +224,7 @@ LIMIT 10
 ```
 ## 7.2 Nonfunctional Requirements
 *Nonfunctional requirements identify how the system operates, accounting for things like usability, performance, and compliance.*
-## 7.2.1 Look and Feel Requirements
+### 7.2.1 Look and Feel Requirements
 *Add the tag `#assignment_5` to Nonfunctional_Requirements files you wish to include. Up to 3 files with the tags `#look_and_feel` and `#assignment_5` will automatically display below, sorted by ID ascending.*
 ```dataview
 TABLE WITHOUT ID 
@@ -237,7 +237,7 @@ FROM #look_and_feel AND #assignment_5
 SORT count ASC
 LIMIT 3
 ```
-## 7.2.2 Usability and Humanity Requirements
+### 7.2.2 Usability and Humanity Requirements
 *Add the tag `#assignment_5` to Nonfunctional_Requirements files you wish to include. Up to 3 files with the tags `#usability_and_humanity` and `#assignment_5` will automatically display below, sorted by ID ascending.*
 ```dataview
 TABLE WITHOUT ID 
@@ -250,7 +250,7 @@ FROM #usability_and_humanity AND #assignment_5
 SORT count ASC
 LIMIT 3
 ```
-## 7.2.3 Performance Requirements
+### 7.2.3 Performance Requirements
 *Add the tag `#assignment_5` to Nonfunctional_Requirements files you wish to include. Up to 3 files with the tags `#performance` and `#assignment_5` will automatically display below, sorted by ID ascending.*
 ```dataview
 TABLE WITHOUT ID 
@@ -263,7 +263,7 @@ FROM #performance AND #assignment_5
 SORT count ASC
 LIMIT 3
 ```
-## 7.2.4 Operational Requirements
+### 7.2.4 Operational Requirements
 *Add the tag `#assignment_5` to Nonfunctional_Requirements files you wish to include. Up to 3 files with the tags `#operational` and `#assignment_5` will automatically display below, sorted by ID ascending.*
 ```dataview
 TABLE WITHOUT ID 
@@ -276,7 +276,7 @@ FROM #performance AND #assignment_5
 SORT count ASC
 LIMIT 3
 ```
-## 7.2.5 Maintainability Requirements
+### 7.2.5 Maintainability Requirements
 *Add the tag `#assignment_5` to Nonfunctional_Requirements files you wish to include. Up to 3 files with the tags `#maintainability` and `#assignment_5` will automatically display below, sorted by ID ascending.*
 ```dataview
 TABLE WITHOUT ID 
@@ -289,7 +289,7 @@ FROM #maintainability AND #assignment_5
 SORT count ASC
 LIMIT 3
 ```
-## 7.2.6 Security Requirements
+### 7.2.6 Security Requirements
 *Add the tag `#assignment_5` to Nonfunctional_Requirements files you wish to include. Up to 3 files with the tags `#security` and `#assignment_5` will automatically display below, sorted by ID ascending.*
 ```dataview
 TABLE WITHOUT ID 
@@ -302,7 +302,7 @@ FROM #security AND #assignment_5
 SORT count ASC
 LIMIT 3
 ```
-## 7.2.7 Cultural and Political Requirements
+### 7.2.7 Cultural and Political Requirements
 *Add the tag `#assignment_5` to Nonfunctional_Requirements files you wish to include. Up to 3 files with the tags `#cultural_and_political` and `#assignment_5` will automatically display below, sorted by ID ascending.*
 ```dataview
 TABLE WITHOUT ID 
@@ -315,7 +315,7 @@ FROM #cultural_and_political AND #assignment_5
 SORT count ASC
 LIMIT 3
 ```
-## 7.2.8 Legal Requirements
+### 7.2.8 Legal Requirements
 *Add the tag `#assignment_5` to Nonfunctional_Requirements files you wish to include. Up to 3 files with the tags `#legal` and `#assignment_5` will automatically display below, sorted by ID ascending.*
 ```dataview
 TABLE WITHOUT ID 
